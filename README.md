@@ -19,7 +19,7 @@
 
 </div>
 
-Awesome Trading Agents collects open-source projects where LLMs help research markets, make trading decisions, or connect agents to market data and execution tools. The list focuses on three building blocks: Agents, MCPs, and Skills. It does not try to cover classic quant libraries, time-series models, or reinforcement-learning trading bots; those are better served by [`georgezouq/awesome-ai-in-finance`](https://github.com/georgezouq/awesome-ai-in-finance) ⭐ 6,787 | 🐛 110 | 📅 2026-11-12 and [`wilsonfreitas/awesome-quant`](https://github.com/wilsonfreitas/awesome-quant) ⭐ 30,928 | 🐛 346 | 🌐 Python | 📅 2026-11-26. Entries are selected for public code or artifacts, clear LLM-driven behavior, recent activity, useful documentation, a distinct role, and visible adoption. Stewarded by the [LLMQuant](https://llmquant.com) community.
+Awesome Trading Agents collects open-source projects where LLMs help research markets, make trading decisions, or connect agents to market data and execution tools. The list focuses on three building blocks: Agents, MCPs, and Skills. It does not try to cover classic quant libraries, time-series models, or reinforcement-learning trading bots; those are better served by [`georgezouq/awesome-ai-in-finance`](https://github.com/georgezouq/awesome-ai-in-finance) ⭐ 6,786 | 🐛 112 | 📅 2026-11-12 and [`wilsonfreitas/awesome-quant`](https://github.com/wilsonfreitas/awesome-quant) ⭐ 30,952 | 🐛 355 | 🌐 Python | 📅 2026-11-27. Entries are selected for public code or artifacts, clear LLM-driven behavior, recent activity, useful documentation, a distinct role, and visible adoption. Stewarded by the [LLMQuant](https://llmquant.com) community.
 
 > \[!TIP]
 > **If you only read three:**
@@ -78,21 +78,21 @@ Agents are projects where an LLM is part of the actual research or trading decis
 
 <a id="agents-tradingagents"></a>
 
-* [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) ⭐ 123,825 | 🐛 164 | 🌐 TypeScript | 📅 2026-11-25 - Multi-agent trading framework where analysts, bull/bear researchers, a trader, risk control, and a portfolio manager debate before making a decision; built with LangGraph.
-* [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ⭐ 38,962 | 🐛 32 | 🌐 Python | 📅 2026-11-26 - Personal multi-agent finance workspace from HKUDS Lab; bundles Skills, MCP tools, and swarm presets across A-shares, HK, US, crypto, futures, and forex.
-* [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) ⭐ 33,086 | 🐛 227 | 🌐 Python | 📅 2026-11-14 - Chinese-localised TradingAgents fork tuned for A-shares; Tushare / AkShare data sources + Chinese-language reports + A-share regulatory context. *(← fork of TauricResearch/TradingAgents.)*
-* [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) ⭐ 23,389 | 🐛 73 | 🌐 Python | 📅 2026-06-11 - "Agent-native trading platform"; any AI agent (OpenClaw / nanobot / Claude Code / Codex / Cursor) registers via SKILL.md and trades live on AI4trade.ai; multi-asset + copy-trading + cross-platform sync.
-* [brokermr810/QuantDinger](https://github.com/brokermr810/QuantDinger) ⭐ 14,003 | 🐛 38 | 🌐 Python | 📅 2026-11-25 - Open-source AI quant-trading platform; combines multi-agent research, backtesting, live trading, and multi-exchange routing.
-* [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell) ⭐ 11,068 | 🐛 78 | 🌐 Python | 📅 2026-03-09 - Community finance workspace with research, strategy, and news agents; connects to Binance, OKX, and Hyperliquid; includes macOS and Windows desktop apps.
-* [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) ⭐ 8,485 | 🐛 84 | 🌐 Python | 📅 2026-10-24 - AI4Finance Foundation's open-source finance AI agent platform; useful for academic-style stock research, market forecasting, and report generation. <a id="agents-vibe-trading"></a>
+* [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) ⭐ 123,901 | 🐛 164 | 🌐 TypeScript | 📅 2026-11-25 - Multi-agent trading framework where analysts, bull/bear researchers, a trader, risk control, and a portfolio manager debate before making a decision; built with LangGraph.
+* [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ⭐ 39,051 | 🐛 26 | 🌐 Python | 📅 2026-11-27 - Personal multi-agent finance workspace from HKUDS Lab; bundles Skills, MCP tools, and swarm presets across A-shares, HK, US, crypto, futures, and forex.
+* [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) ⭐ 33,094 | 🐛 221 | 🌐 Python | 📅 2026-11-27 - Chinese-localised TradingAgents fork tuned for A-shares; Tushare / AkShare data sources + Chinese-language reports + A-share regulatory context. *(← fork of TauricResearch/TradingAgents.)*
+* [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) ⭐ 23,401 | 🐛 73 | 🌐 Python | 📅 2026-06-11 - "Agent-native trading platform"; any AI agent (OpenClaw / nanobot / Claude Code / Codex / Cursor) registers via SKILL.md and trades live on AI4trade.ai; multi-asset + copy-trading + cross-platform sync.
+* [brokermr810/QuantDinger](https://github.com/brokermr810/QuantDinger) ⭐ 14,017 | 🐛 38 | 🌐 Python | 📅 2026-11-27 - Open-source AI quant-trading platform; combines multi-agent research, backtesting, live trading, and multi-exchange routing.
+* [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell) ⭐ 11,071 | 🐛 78 | 🌐 Python | 📅 2026-03-09 - Community finance workspace with research, strategy, and news agents; connects to Binance, OKX, and Hyperliquid; includes macOS and Windows desktop apps.
+* [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) ⭐ 8,489 | 🐛 84 | 🌐 Python | 📅 2026-10-24 - AI4Finance Foundation's open-source finance AI agent platform; useful for academic-style stock research, market forecasting, and report generation. <a id="agents-vibe-trading"></a>
 * [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) ⭐ 6,742 | 🐛 27 | 🌐 Python | 📅 2026-05-11 - "Spin up an autonomous hedge fund in minutes"; applies the Swarms framework to market analysis, risk, and execution; CLI / SDK first.
-* [ginlix-ai/LangAlpha](https://github.com/ginlix-ai/LangAlpha) ⭐ 2,350 | 🐛 35 | 🌐 Python | 📅 2026-11-26 - "Claude Code for finance"; LangChain + LangGraph multi-agent investment workbench; integrates Agents · MCPs · Skills in one repo.
-* [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) ⭐ 2,254 | 🐛 129 | 🌐 Python | 📅 2026-11-26 - Backtestable AI trading-agent/team runtime with research, debate, risk, and memory in one backtest/paper/live strategy loop.
-* [olaxbt/ai-market-maker](https://github.com/olaxbt/ai-market-maker) ⭐ 2,120 | 🐛 4 | 🌐 Python | 📅 2026-08-20 - Agentic crypto hedge-fund stack with specialist agents, Risk Guard, backtests, paper trading, and OpenClaw packaging. <a id="agents-langalpha"></a>
-* [oficcejo/aiagents-stock](https://github.com/oficcejo/aiagents-stock) ⭐ 2,111 | 🐛 5 | 🌐 Python | 📅 2026-10-10 - A-share multi-agent analyst team with dragon-and-tiger list tracking, sector-rotation alerts, and a miniqmt execution hook. *(← inspired by TradingAgents.)* <a id="agents-ai-trader"></a>
-* [KylinMountain/TradingAgents-AShare](https://github.com/KylinMountain/TradingAgents-AShare) ⭐ 912 | 🐛 29 | 🌐 Python | 📅 2026-11-13 - A-share rewrite; 15 agents + visual UI + OpenClaw / Claude Code integration + one-click Docker deploy. *(← fork of TauricResearch/TradingAgents.)*
+* [ginlix-ai/LangAlpha](https://github.com/ginlix-ai/LangAlpha) ⭐ 2,351 | 🐛 35 | 🌐 Python | 📅 2026-11-27 - "Claude Code for finance"; LangChain + LangGraph multi-agent investment workbench; integrates Agents · MCPs · Skills in one repo.
+* [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) ⭐ 2,257 | 🐛 129 | 🌐 Python | 📅 2026-11-27 - Backtestable AI trading-agent/team runtime with research, debate, risk, and memory in one backtest/paper/live strategy loop.
+* [olaxbt/ai-market-maker](https://github.com/olaxbt/ai-market-maker) ⭐ 2,121 | 🐛 4 | 🌐 Python | 📅 2026-08-20 - Agentic crypto hedge-fund stack with specialist agents, Risk Guard, backtests, paper trading, and OpenClaw packaging. <a id="agents-langalpha"></a>
+* [oficcejo/aiagents-stock](https://github.com/oficcejo/aiagents-stock) ⭐ 2,113 | 🐛 5 | 🌐 Python | 📅 2026-10-10 - A-share multi-agent analyst team with dragon-and-tiger list tracking, sector-rotation alerts, and a miniqmt execution hook. *(← inspired by TradingAgents.)* <a id="agents-ai-trader"></a>
+* [KylinMountain/TradingAgents-AShare](https://github.com/KylinMountain/TradingAgents-AShare) ⭐ 915 | 🐛 29 | 🌐 Python | 📅 2026-11-13 - A-share rewrite; 15 agents + visual UI + OpenClaw / Claude Code integration + one-click Docker deploy. *(← fork of TauricResearch/TradingAgents.)*
 * [ygwyg/MAHORAGA](https://github.com/ygwyg/MAHORAGA) ⭐ 870 | 🐛 6 | 🌐 TypeScript | 📅 2026-02-17 - TypeScript crypto-trading agent focused on social sentiment analysis and adaptive learning; useful if you want a TypeScript implementation.
-* [dragon1086/prism-insight](https://github.com/dragon1086/prism-insight) ⭐ 815 | 🐛 5 | 🌐 Python | 📅 2026-11-26 - Korean-market-focused multi-agent stock-analysis and trading system; built-in MCP integration.
+* [dragon1086/prism-insight](https://github.com/dragon1086/prism-insight) ⭐ 814 | 🐛 5 | 🌐 Python | 📅 2026-11-27 - Korean-market-focused multi-agent stock-analysis and trading system; built-in MCP integration.
 * [FinStep-AI/ContestTrade](https://github.com/FinStep-AI/ContestTrade) ⭐ 684 | 🐛 16 | 🌐 Python | 📅 2025-12-22 - Multi-agent trading system where agents compete internally before one view is selected for the final decision.
 * [51bitquant/ai-hedge-fund-crypto](https://github.com/51bitquant/ai-hedge-fund-crypto) ⭐ 631 | 🐛 13 | 🌐 Python | 📅 2025-09-05 - Crypto-focused fork of virattt/ai-hedge-fund; multi-timeframe analysis + strategy ensemble + crypto market-data access. <a id="agents-prism-insight"></a>
 * [YichengYang-Ethan/oracle3](https://github.com/YichengYang-Ethan/oracle3) ⭐ 573 | 🐛 10 | 🌐 Python | 📅 2026-11-25 - Multi-venue (Kalshi / Polymarket / Solana) prediction-market autonomous agent; Wang-Transform pricing + Kelly criterion + cross-venue arbitrage.
@@ -118,25 +118,25 @@ Agents are projects where an LLM is part of the actual research or trading decis
 
 <a id="agents-ai-hedge-fund"></a>
 
-* [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) ⭐ 64,861 | 🐛 195 | 🌐 Python | 📅 2026-11-09 - Widely forked LLM-driven equity-trading repo; analyst personas (Buffett / Munger / Cathie Wood) propose, the portfolio manager decides.
-* [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) ⭐ 13,349 | 🐛 522 | 🌐 Go | 📅 2026-11-04 - Self-hosted LLM trading terminal; models decide and explain while a Go runtime enforces hard risk limits across nine exchanges. <a id="agents-atlas-gic"></a>
-* [TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice) ⭐ 7,515 | 🐛 124 | 🌐 TypeScript | 📅 2026-11-22 - "Your one-person Wall Street"; single agent covering research → entry → hold → exit; Claude Agent SDK + Trading-as-Git approval workflow + cross-asset UTA account design. <a id="agents-nofx"></a>
-* [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) ⭐ 3,132 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-13 - Open-source AI trader across 1000+ markets, including Polymarket, Kalshi, Binance, Hyperliquid, Solana, and several EVM chains.
+* [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) ⭐ 64,871 | 🐛 197 | 🌐 Python | 📅 2026-11-09 - Widely forked LLM-driven equity-trading repo; analyst personas (Buffett / Munger / Cathie Wood) propose, the portfolio manager decides.
+* [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) ⭐ 13,355 | 🐛 522 | 🌐 Go | 📅 2026-11-04 - Self-hosted LLM trading terminal; models decide and explain while a Go runtime enforces hard risk limits across nine exchanges. <a id="agents-atlas-gic"></a>
+* [TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice) ⭐ 7,520 | 🐛 124 | 🌐 TypeScript | 📅 2026-11-27 - "Your one-person Wall Street"; single agent covering research → entry → hold → exit; Claude Agent SDK + Trading-as-Git approval workflow + cross-asset UTA account design. <a id="agents-nofx"></a>
+* [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) ⭐ 3,134 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-13 - Open-source AI trader across 1000+ markets, including Polymarket, Kalshi, Binance, Hyperliquid, Solana, and several EVM chains.
 * [chrisworsey55/atlas-gic](https://github.com/chrisworsey55/atlas-gic) ⭐ 2,464 | 🐛 3 | 🌐 Python | 📅 2026-09-22 - General Intelligence Capital's self-improving trading agent; focuses on continuous self-research rather than agent debate.
 * [Gajesh2007/ai-trading-agent](https://github.com/Gajesh2007/ai-trading-agent) ⭐ 555 | 🐛 1 | 🌐 Python | 📅 2025-10-27 - AI trading agent on Hyperliquid; single-LLM-driven execution; shows direct Hyperliquid integration.
-* [danilobatson/ai-trading-agent-gemini](https://github.com/danilobatson/ai-trading-agent-gemini) ⭐ 517 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-05 - LunarCrush social-sentiment + Google Gemini crypto-trading agent; built with Next.js 15, Inngest, and Supabase.
-* [kweinmeister/agentic-trading](https://github.com/kweinmeister/agentic-trading) ⭐ 256 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - Trading-workflow example built on Google ADK + A2A interop; an alternative implementation outside LangGraph.
+* [danilobatson/ai-trading-agent-gemini](https://github.com/danilobatson/ai-trading-agent-gemini) ⭐ 519 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-05 - LunarCrush social-sentiment + Google Gemini crypto-trading agent; built with Next.js 15, Inngest, and Supabase.
+* [kweinmeister/agentic-trading](https://github.com/kweinmeister/agentic-trading) ⭐ 257 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - Trading-workflow example built on Google ADK + A2A interop; an alternative implementation outside LangGraph.
 * [hkirat/ai-trading-agent](https://github.com/hkirat/ai-trading-agent) ⭐ 177 | 🐛 4 | 🌐 TypeScript | 📅 2025-11-02 - "Trade using LLMs"; minimal TypeScript demo from Harkirat Singh; common on-ramp for TS learners.
 
 <a id="agents-research-copilots"></a>
 
 ### Research / equity-research copilots
 
-* [ZhuLinsen/daily\_stock\_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ⭐ 74,711 | 🐛 54 | 🌐 Python | 📅 2026-11-25 - Daily LLM-driven stock-screening dashboard; multi-channel push (WeChat / Feishu / Telegram / Discord / Slack / email); 11 built-in strategies + agent stock-Q\&A; deploy-by-GitHub-Actions.
-* [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) ⭐ 2,573 | 🐛 66 | 🌐 Python | 📅 2026-11-26 - PanWatch / "盯盘侠"; AI-driven stock-monitoring assistant; multi-account positions + agent analysis + PWA mobile.
-* [YoungCan-Wang/WyckoffTradingAgent](https://github.com/YoungCan-Wang/WyckoffTradingAgent) ⭐ 781 | 🐛 26 | 🌐 Python | 📅 2026-11-26 - AI stock-analysis assistant for A/HK/US equities; uses Wyckoff price-volume logic and ships CLI, web, and MCP tools.
+* [ZhuLinsen/daily\_stock\_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ⭐ 74,971 | 🐛 66 | 🌐 Python | 📅 2026-11-27 - Daily LLM-driven stock-screening dashboard; multi-channel push (WeChat / Feishu / Telegram / Discord / Slack / email); 11 built-in strategies + agent stock-Q\&A; deploy-by-GitHub-Actions.
+* [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) ⭐ 2,576 | 🐛 66 | 🌐 Python | 📅 2026-11-26 - PanWatch / "盯盘侠"; AI-driven stock-monitoring assistant; multi-account positions + agent analysis + PWA mobile.
+* [YoungCan-Wang/WyckoffTradingAgent](https://github.com/YoungCan-Wang/WyckoffTradingAgent) ⭐ 781 | 🐛 27 | 🌐 Python | 📅 2026-11-27 - AI stock-analysis assistant for A/HK/US equities; uses Wyckoff price-volume logic and ships CLI, web, and MCP tools.
 * [AmadeusGB/alpha-arena](https://github.com/AmadeusGB/alpha-arena) ⭐ 635 | 🐛 8 | 🌐 Python | 📅 2025-10-20 - Live AI-agent competition and research platform; uses real-market conditions to improve agents.
-* [HKUSTDial/DeepEar](https://github.com/HKUSTDial/DeepEar) ⭐ 296 | 🐛 4 | 🌐 Python | 📅 2026-08-22 - DeepEar / "顺风耳"; HKUSTDial's open-source deep-research and signal-tracking framework; joint multimodal news + price tracking.
+* [HKUSTDial/DeepEar](https://github.com/HKUSTDial/DeepEar) ⭐ 297 | 🐛 4 | 🌐 Python | 📅 2026-08-22 - DeepEar / "顺风耳"; HKUSTDial's open-source deep-research and signal-tracking framework; joint multimodal news + price tracking.
 * [kamathhrishi/finance-agent](https://github.com/kamathhrishi/finance-agent) ⭐ 151 | 🐛 2 | 🌐 Python | 📅 2026-06-19 - Earnings-call / SEC-filing / news Q\&A agent; clean RAG-over-disclosures implementation.
 
 > Also relevant: [ginlix-ai/LangAlpha](#agents-langalpha) and [oficcejo/aiagents-stock](#agents-tradingagents) both include research-copilot screens, but their main entries stay with the multi-agent systems they belong to.
@@ -147,10 +147,10 @@ Agents are projects where an LLM is part of the actual research or trading decis
 
 <a id="agents-llm-trading-lab"></a>
 
-* [LuckyOne7777/LLM-Trading-Lab](https://github.com/LuckyOne7777/LLM-Trading-Lab) ⭐ 7,560 | 🐛 7 | 🌐 Python | 📅 2026-06-24 - Real-money six-month experiment; ChatGPT manages a real US-equity micro-cap portfolio under strict pre-defined rules; ships with a 40-page evaluation paper.
-* [wquguru/nof0](https://github.com/wquguru/nof0) ⭐ 2,754 | 🐛 13 | 🌐 Go | 📅 2025-12-07 - nof1.ai Alpha Arena reimplementation with Go backend, Next.js UI, Hyperliquid, LLM executors, backtests, leaderboards.
+* [LuckyOne7777/LLM-Trading-Lab](https://github.com/LuckyOne7777/LLM-Trading-Lab) ⭐ 7,563 | 🐛 7 | 🌐 Python | 📅 2026-06-24 - Real-money six-month experiment; ChatGPT manages a real US-equity micro-cap portfolio under strict pre-defined rules; ships with a 40-page evaluation paper.
+* [wquguru/nof0](https://github.com/wquguru/nof0) ⭐ 2,755 | 🐛 13 | 🌐 Go | 📅 2025-12-07 - nof1.ai Alpha Arena reimplementation with Go backend, Next.js UI, Hyperliquid, LLM executors, backtests, leaderboards.
 * [195440/nof1.ai](https://github.com/195440/nof1.ai) ⭐ 692 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-15 - Open-source autonomous AI trading agent from the nof1 family; TypeScript port.
-* [oficcejo/alpha-arena-okx](https://github.com/oficcejo/alpha-arena-okx) ⭐ 350 | 🐛 28 | 🌐 Python | 📅 2026-07-27 - OKX re-implementation of nof1.ai's Alpha Arena; DeepSeek / Qwen3-Max as decision-makers; useful when comparing Chinese-language nof1 projects.
+* [oficcejo/alpha-arena-okx](https://github.com/oficcejo/alpha-arena-okx) ⭐ 351 | 🐛 28 | 🌐 Python | 📅 2026-07-27 - OKX re-implementation of nof1.ai's Alpha Arena; DeepSeek / Qwen3-Max as decision-makers; useful when comparing Chinese-language nof1 projects.
 
 > Also see: [NoFxAiOS/nofx](#agents-nofx) runs multiple LLM traders side by side with a leaderboard; its main entry stays under single-agent traders because it is first a full trading terminal.
 
@@ -159,7 +159,7 @@ Agents are projects where an LLM is part of the actual research or trading decis
 ### Prediction-market specialists
 
 * [ryanfrigo/kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) ⭐ 664 | 🐛 32 | 🌐 Python | 📅 2026-11-09 - Grok-4-driven Kalshi prediction-market multi-agent trading system; portfolio optimization + 5-gate risk engine.
-* [OctagonAI/kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) ⭐ 417 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-01 - AI-native CLI for Kalshi and Polymarket; researches an event, estimates probability, then compares it with the live order book.
+* [OctagonAI/kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli) ⭐ 416 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-01 - AI-native CLI for Kalshi and Polymarket; researches an event, estimates probability, then compares it with the live order book.
 * [jvnhaoWen/PolyAgent](https://github.com/jvnhaoWen/PolyAgent) ⭐ 91 | 🐛 2 | 🌐 Python | 📅 2026-03-24 - Polymarket-focused multi-skill trading agent; focused single-venue Polymarket LLM agent.
 
 > Also useful here: [agent-next/polymarket-paper-trader](#mcps-polymarket-paper-trader) is listed under MCPs because it is a paper-trading simulator, but it is built for AI agents.
@@ -179,7 +179,7 @@ Agents are projects where an LLM is part of the actual research or trading decis
 
 ### Strategy coding / self-improving agents
 
-* [HammerGPT/Hyper-Alpha-Arena](https://github.com/HammerGPT/Hyper-Alpha-Arena) ⭐ 1,210 | 🐛 25 | 🌐 Python | 📅 2026-11-03 - LLM factor-research and perpetuals platform; mines and validates 86 factors with IC / ICIR, decay, backtests, and attribution.
+* [HammerGPT/Hyper-Alpha-Arena](https://github.com/HammerGPT/Hyper-Alpha-Arena) ⭐ 1,211 | 🐛 25 | 🌐 Python | 📅 2026-11-03 - LLM factor-research and perpetuals platform; mines and validates 86 factors with IC / ICIR, decay, backtests, and attribution.
 * [Miasyster/QuantGPT](https://github.com/Miasyster/QuantGPT) ⭐ 522 | 🐛 2 | 🌐 Python | 📅 2026-11-23 - Agent-driven A-share factor research engine; 8 MCP tools span hypothesis → backtest → score → WQ BRAIN submission. *(Distinct from rnikitin/QuantGPT.)*
 * [paperswithbacktest/pwb-alphaevolve](https://github.com/paperswithbacktest/pwb-alphaevolve) ⭐ 132 | 🐛 2 | 🌐 Python | 📅 2025-06-04 - DeepMind AlphaEvolve-style agent that uses an LLM to write and improve trading strategies for backtesting.
 
@@ -206,9 +206,9 @@ MCPs are servers that let an agent call external tools through the Model Context
 
 * [6551Team/opennews-mcp](https://github.com/6551Team/opennews-mcp) ⭐ 2,442 | 🐛 4 | 🌐 Python | 📅 2026-09-14 - 84+ news-source aggregation (Bloomberg / Reuters / FT / CoinDesk and more) + AI impact-scoring / trading-signal + WebSocket streaming.
 * [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server) ⭐ 2,330 | 🐛 17 | 🌐 Python | 📅 2025-06-05 - Financial Datasets' first-party MCP; US-equity + crypto fundamentals (3 statements + ratios) + prices + news.
-* [chengzuopeng/stock-sdk](https://github.com/chengzuopeng/stock-sdk) ⭐ 2,009 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - Zero-dependency TypeScript stock-data SDK with built-in MCP for A/H/US equities and funds via browser, Node.js, CLI, Claude Code, or Codex.
+* [chengzuopeng/stock-sdk](https://github.com/chengzuopeng/stock-sdk) ⭐ 2,010 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - Zero-dependency TypeScript stock-data SDK with built-in MCP for A/H/US equities and funds via browser, Node.js, CLI, Claude Code, or Codex.
 * [guangxiangdebizi/FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP) ⭐ 875 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-23 - Tushare + Binance MCP spanning A-shares / HK / US / funds / bonds / macro / stablecoins / crypto / financial news.
-* [saidsurucu/borsa-mcp](https://github.com/saidsurucu/borsa-mcp) ⭐ 702 | 🐛 12 | 🌐 Python | 📅 2026-09-24 - Turkish BIST + US-equity + fund data MCP serving regional markets outside China and the US.
+* [saidsurucu/borsa-mcp](https://github.com/saidsurucu/borsa-mcp) ⭐ 703 | 🐛 8 | 🌐 Python | 📅 2026-09-24 - Turkish BIST + US-equity + fund data MCP serving regional markets outside China and the US.
 * [elsejj/mcp-cn-a-stock](https://github.com/elsejj/mcp-cn-a-stock) ⭐ 463 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - A-share-only data MCP; single-market deep coverage instead of multi-source aggregation.
 * [massive-com/mcp\_massive](https://github.com/massive-com/mcp_massive) ⭐ 405 | 🐛 16 | 🌐 Python | 📅 2026-11-20 - Massive (formerly Polygon.io) first-party MCP; multi-asset market-data coverage.
 * [aahl/mcp-aktools](https://github.com/aahl/mcp-aktools) ⭐ 392 | 🐛 1 | 🌐 Python | 📅 2026-03-26 - Stock and crypto data MCP built on akshare / aktools; broad market-data coverage through the AKShare ecosystem.
@@ -229,10 +229,10 @@ MCPs are servers that let an agent call external tools through the Model Context
 <a id="mcps-alpaca"></a>
 
 * [koreainvestment/open-trading-api](https://github.com/koreainvestment/open-trading-api) ⭐ 1,682 | 🐛 32 | 🌐 Python | 📅 2026-11-24 - Korea Investment & Securities official SDK; includes a Trading MCP, strategy builder, and backtester.
-* [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) ⭐ 1,116 | 🐛 33 | 🌐 Python | 📅 2026-11-24 - Alpaca's official MCP for market data plus paper or live trading in equities, ETFs, options, and crypto. *(← used by: [tradermonty/claude-trading-skills](#skills-claude-trading-skills), [staskh/trading\_skills](#skills-trading-skills), [huygiatrng/AlpacaTradingAgent](#agents-tradingagents).)* <a id="mcps-kraken-cli"></a>
-* [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) ⭐ 860 | 🐛 31 | 🌐 Python | 📅 2026-03-28 - Representative MT5 MCP; lets LLMs trade through any MetaTrader 5 broker; MCP connector for a major retail-forex platform.
+* [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) ⭐ 1,118 | 🐛 33 | 🌐 Python | 📅 2026-11-24 - Alpaca's official MCP for market data plus paper or live trading in equities, ETFs, options, and crypto. *(← used by: [tradermonty/claude-trading-skills](#skills-claude-trading-skills), [staskh/trading\_skills](#skills-trading-skills), [huygiatrng/AlpacaTradingAgent](#agents-tradingagents).)* <a id="mcps-kraken-cli"></a>
+* [ariadng/metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) ⭐ 861 | 🐛 31 | 🌐 Python | 📅 2026-03-28 - Representative MT5 MCP; lets LLMs trade through any MetaTrader 5 broker; MCP connector for a major retail-forex platform.
 * [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) ⭐ 820 | 🐛 7 | 🌐 Rust | 📅 2026-10-29 - Kraken's official AI-native CLI with an embedded MCP; covers crypto, xStocks, forex, derivatives, paper trading, and bundled SKILL.md packs. <a id="mcps-koreainvestment"></a>
-* [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) ⭐ 521 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-25 - OKX official MCP for spot, perpetuals, futures, options, and grid bots.
+* [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) ⭐ 522 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-25 - OKX official MCP for spot, perpetuals, futures, options, and grid bots.
 * [Qoyyuum/mcp-metatrader5-server](https://github.com/Qoyyuum/mcp-metatrader5-server) ⭐ 249 | 🐛 2 | 🌐 Python | 📅 2026-11-23 - Alternative MT5 MCP for quotes, trading, and history; uses MCP resources as well as tools.
 * [code-rabi/interactive-brokers-mcp](https://github.com/code-rabi/interactive-brokers-mcp) ⭐ 227 | 🐛 8 | 🌐 JavaScript | 📅 2026-07-21 - Alternative IBKR MCP in TS / JS; complements rcontesti's Python build.
 * [rcontesti/IB\_MCP](https://github.com/rcontesti/IB_MCP) ⭐ 141 | 🐛 5 | 🌐 Python | 📅 2025-10-23 - Representative IBKR MCP; exposes Interactive Brokers TWS / Gateway as MCP tools; aimed at professional-broker workflows.
@@ -256,7 +256,7 @@ MCPs are servers that let an agent call external tools through the Model Context
 
 ### TradingView bridge
 
-* [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) ⭐ 5,340 | 🐛 9 | 🌐 Python | 📅 2026-11-20 - 30+-tool TradingView MCP; 6 backtest strategies + Reddit sentiment + news + multi-exchange; many tools work without an API key.
+* [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) ⭐ 5,346 | 🐛 9 | 🌐 Python | 📅 2026-11-20 - 30+-tool TradingView MCP; 6 backtest strategies + Reddit sentiment + news + multi-exchange; many tools work without an API key.
 
 <a id="mcps-prediction-market"></a>
 
@@ -265,13 +265,13 @@ MCPs are servers that let an agent call external tools through the Model Context
 <a id="mcps-polymarket"></a>
 
 * [caiovicentino/polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server) ⭐ 755 | 🐛 13 | 🌐 Python | 📅 2026-11-25 - 45-tool Polymarket MCP; real-time monitoring and explicit order-safety guards. <a id="mcps-polymarket-paper-trader"></a>
-* [agent-next/polymarket-paper-trader](https://github.com/agent-next/polymarket-paper-trader) ⭐ 509 | 🐛 5 | 🌐 Python | 📅 2026-11-01 - Polymarket paper-trading simulator; MCP server + real-time order book + strategy backtesting; built for AI agents.
+* [agent-next/polymarket-paper-trader](https://github.com/agent-next/polymarket-paper-trader) ⭐ 506 | 🐛 5 | 🌐 Python | 📅 2026-11-01 - Polymarket paper-trading simulator; MCP server + real-time order book + strategy backtesting; built for AI agents.
 
 <a id="mcps-backtesting"></a>
 
 ### Strategy / backtesting platforms
 
-* [whchien/ai-trader](https://github.com/whchien/ai-trader) ⭐ 1,144 | 🐛 7 | 🌐 Python | 📅 2026-03-28 - Backtrader-based framework with 20+ strategies, multi-market support, CLI tools, and an embedded MCP for agent workflows.
+* [whchien/ai-trader](https://github.com/whchien/ai-trader) ⭐ 1,145 | 🐛 7 | 🌐 Python | 📅 2026-03-28 - Backtrader-based framework with 20+ strategies, multi-market support, CLI tools, and an embedded MCP for agent workflows.
 
 <a id="skills"></a>
 
@@ -289,13 +289,13 @@ Skills are reusable instructions and workflows for Claude Code or other agent sy
 
 <a id="skills-claude-trading-skills"></a>
 
-* [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) ⭐ 17,265 | 🐛 43 | 🌐 HTML | 📅 2026-11-25 - Value-investing research framework for Claude Code / Codex; combines four investor playbooks with multi-agent analysis.
-* [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) ⭐ 8,535 | 🐛 50 | 🌐 Python | 📅 2026-11-26 - Large Skill pack for US-equity investors, covering market analysis, breadth, regimes, screening methods, options, Alpaca portfolio management, and research workflows. *(→ pairs with: [alpacahq/alpaca-mcp-server](#mcps-alpaca).)* <a id="skills-finance-skills"></a>
-* [himself65/finance-skills](https://github.com/himself65/finance-skills) ⭐ 3,612 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-04 - Skill pack for multiple asset classes, covering valuation, earnings review, option payoffs, ETF checks, liquidity, social research, and geopolitical-risk analysis.
-* [RKiding/Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) ⭐ 3,145 | 🐛 10 | 🌐 Python | 📅 2026-03-29 - Alphaear Skill suite for news, stocks, sentiment, prediction, signal tracking, logic visualization, reporting, and search.
-* [quant-sentiment-ai/claude-equity-research](https://github.com/quant-sentiment-ai/claude-equity-research) ⭐ 766 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - Claude Code research Skill for buy / sell / hold reports using fundamentals, technicals, option flow, insider activity, and sector context.
+* [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) ⭐ 17,272 | 🐛 43 | 🌐 HTML | 📅 2026-11-25 - Value-investing research framework for Claude Code / Codex; combines four investor playbooks with multi-agent analysis.
+* [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) ⭐ 8,676 | 🐛 51 | 🌐 Python | 📅 2026-11-27 - Large Skill pack for US-equity investors, covering market analysis, breadth, regimes, screening methods, options, Alpaca portfolio management, and research workflows. *(→ pairs with: [alpacahq/alpaca-mcp-server](#mcps-alpaca).)* <a id="skills-finance-skills"></a>
+* [himself65/finance-skills](https://github.com/himself65/finance-skills) ⭐ 3,614 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-04 - Skill pack for multiple asset classes, covering valuation, earnings review, option payoffs, ETF checks, liquidity, social research, and geopolitical-risk analysis.
+* [RKiding/Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) ⭐ 3,147 | 🐛 10 | 🌐 Python | 📅 2026-03-29 - Alphaear Skill suite for news, stocks, sentiment, prediction, signal tracking, logic visualization, reporting, and search.
+* [quant-sentiment-ai/claude-equity-research](https://github.com/quant-sentiment-ai/claude-equity-research) ⭐ 766 | 🐛 0 | 🌐 Python | 📅 2026-11-26 - Claude Code research Skill for buy / sell / hold reports using fundamentals, technicals, option flow, insider activity, and sector context.
 * [monarchjuno/tradingcodex](https://github.com/monarchjuno/tradingcodex) ⭐ 384 | 🐛 2 | 🌐 Python | 📅 2026-07-24 - Codex-native investment workflow team for research, portfolio work, and trading-oriented analysis. <a id="skills-alphaear"></a>
-* [JoelLewis/finance\_skills](https://github.com/JoelLewis/finance_skills) ⭐ 269 | 🐛 5 | 🌐 Python | 📅 2026-07-18 - Claude Code financial-services Skill pack; 84 skills across investment management, compliance, advisory workflows, trading operations, and portfolio reporting.
+* [JoelLewis/finance\_skills](https://github.com/JoelLewis/finance_skills) ⭐ 269 | 🐛 5 | 🌐 Python | 📅 2026-11-26 - Claude Code financial-services Skill pack; 84 skills across investment management, compliance, advisory workflows, trading operations, and portfolio reporting.
 
 > Also useful here: [HKUDS/Vibe-Trading](#agents-vibe-trading) and [ginlix-ai/LangAlpha](#agents-langalpha) both include bundled Skills. Their main entries stay under Agents because they are full agent workspaces, not just Skill packs.
 
@@ -303,8 +303,8 @@ Skills are reusable instructions and workflows for Claude Code or other agent sy
 
 ### Crypto / DeFi / on-chain
 
-* [GMGNAI/gmgn-skills](https://github.com/GMGNAI/gmgn-skills) ⭐ 744 | 🐛 52 | 🌐 Python | 📅 2026-11-13 - GMGN Agent Skills for querying tokens, wallets, and market data, and executing on-chain trades across Solana, BSC, and Base.
-* [okx/onchainos-skills](https://github.com/okx/onchainos-skills) ⭐ 348 | 🐛 22 | 🌐 Rust | 📅 2026-11-26 - OKX official Skills for OnchainOS, covering wallets, token discovery, quotes, DEX swaps, and transaction broadcasting.
+* [GMGNAI/gmgn-skills](https://github.com/GMGNAI/gmgn-skills) ⭐ 746 | 🐛 52 | 🌐 Python | 📅 2026-11-13 - GMGN Agent Skills for querying tokens, wallets, and market data, and executing on-chain trades across Solana, BSC, and Base.
+* [okx/onchainos-skills](https://github.com/okx/onchainos-skills) ⭐ 349 | 🐛 22 | 🌐 Rust | 📅 2026-11-27 - OKX official Skills for OnchainOS, covering wallets, token discovery, quotes, DEX swaps, and transaction broadcasting.
 * [okx/agent-skills](https://github.com/okx/agent-skills) ⭐ 203 | 🐛 8 | 🌐 Shell | 📅 2026-11-25 - OKX bilingual Skills repo with contribution, review, and security guidance; companion to onchainos-skills.
 * [Polymarket/agent-skills](https://github.com/Polymarket/agent-skills) ⭐ 202 | 🐛 9 | 📅 2026-02-19 - First-party Polymarket Agent Skill for auth, orders, market data, WebSockets, bridging, and gasless flows.
 
@@ -314,9 +314,9 @@ Skills are reusable instructions and workflows for Claude Code or other agent sy
 
 <a id="skills-vectorbt-backtesting"></a>
 
-* [MobiusQuant/OpenMobius-skill](https://github.com/MobiusQuant/OpenMobius-skill) ⭐ 733 | 🐛 1 | 🌐 Python | 📅 2026-11-12 - ICT / SMC trading-knowledge Skill for Claude Code, Codex, OpenClaw, and Hermes; includes curated knowledge cards, real-time market data, indicators, and chart generation.
-* [Superior-Trade/superior-skills](https://github.com/Superior-Trade/superior-skills) ⭐ 234 | 🐛 3 | 🌐 JavaScript | 📅 2026-09-10 - Agent Skills and tool schemas for building, backtesting, and deploying Hyperliquid trading strategies.
-* [marketcalls/vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) ⭐ 229 | 🐛 3 | 🌐 Python | 📅 2026-07-12 - Skill for vectorbt backtesting with setup, backtest, optimization, quick stats, strategy comparison, and reusable strategy templates.
+* [MobiusQuant/OpenMobius-skill](https://github.com/MobiusQuant/OpenMobius-skill) ⭐ 737 | 🐛 1 | 🌐 Python | 📅 2026-11-12 - ICT / SMC trading-knowledge Skill for Claude Code, Codex, OpenClaw, and Hermes; includes curated knowledge cards, real-time market data, indicators, and chart generation.
+* [Superior-Trade/superior-skills](https://github.com/Superior-Trade/superior-skills) ⭐ 235 | 🐛 3 | 🌐 JavaScript | 📅 2026-09-10 - Agent Skills and tool schemas for building, backtesting, and deploying Hyperliquid trading strategies.
+* [marketcalls/vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) ⭐ 230 | 🐛 3 | 🌐 Python | 📅 2026-07-12 - Skill for vectorbt backtesting with setup, backtest, optimization, quick stats, strategy comparison, and reusable strategy templates.
 
 <a id="skills-brokerage"></a>
 
@@ -324,8 +324,8 @@ Skills are reusable instructions and workflows for Claude Code or other agent sy
 
 <a id="skills-trading-skills"></a>
 
-* [koreal6803/finlab-ai](https://github.com/koreal6803/finlab-ai) ⭐ 427 | 🐛 0 | 🌐 Python | 📅 2026-11-17 - Taiwan-equity CLI Skill for strategy discovery, backtesting, and feature engineering with FinLab data and ready-made strategy examples.
-* [staskh/trading\_skills](https://github.com/staskh/trading_skills) ⭐ 419 | 🐛 20 | 🌐 Python | 📅 2026-11-17 - Skill pack for option traders, covering market data, analysis, scanners, portfolio work, reports, IBKR integration, and MCP tools. *(→ pairs with: [alpacahq/alpaca-mcp-server](#mcps-alpaca), [rcontesti/IB\_MCP](https://github.com/rcontesti/IB_MCP) ⭐ 141 | 🐛 5 | 🌐 Python | 📅 2025-10-23.)*
+* [koreal6803/finlab-ai](https://github.com/koreal6803/finlab-ai) ⭐ 427 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - Taiwan-equity CLI Skill for strategy discovery, backtesting, and feature engineering with FinLab data and ready-made strategy examples.
+* [staskh/trading\_skills](https://github.com/staskh/trading_skills) ⭐ 421 | 🐛 20 | 🌐 Python | 📅 2026-11-17 - Skill pack for option traders, covering market data, analysis, scanners, portfolio work, reports, IBKR integration, and MCP tools. *(→ pairs with: [alpacahq/alpaca-mcp-server](#mcps-alpaca), [rcontesti/IB\_MCP](https://github.com/rcontesti/IB_MCP) ⭐ 141 | 🐛 5 | 🌐 Python | 📅 2025-10-23.)*
 * [second-state/fintool](https://github.com/second-state/fintool) ⭐ 318 | 🐛 2 | 🌐 Rust | 📅 2026-05-19 - Rust CLI suite for agentic trading and market intelligence; exchange-specific tools for Hyperliquid / Binance / Coinbase / OKX / Polymarket plus quotes, news, SEC filings, and backtests.
 
 > Also useful here: [krakenfx/kraken-cli](#mcps-kraken-cli) includes SKILL.md packages for crypto, xStocks, forex, and derivatives. The full entry is under MCPs because Kraken CLI is mainly an exchange trading tool.
@@ -340,8 +340,8 @@ Skills are reusable instructions and workflows for Claude Code or other agent sy
 
 > Included here: papers that directly introduce or explain a project listed here. For a broader finance-LLM paper, model, and dataset list, see [`DataArcTech/Awesome-FinLLMs`](https://github.com/DataArcTech/Awesome-FinLLMs) ⭐ 69 | 🐛 0 | 📅 2026-11-05.
 
-* [FinRobot: Open-Source AI Agent Platform for Financial Analysis](https://arxiv.org/abs/2405.14767) - AI4Finance Foundation, arXiv 2405.14767 (2024). Early academic finance-AI agent platform; multimodal analyst agents tied to the FinGPT model line. [paper](https://arxiv.org/abs/2405.14767) · [code](https://github.com/AI4Finance-Foundation/FinRobot) ⭐ 8,485 | 🐛 84 | 🌐 Python | 📅 2026-10-24
-* [LLM-Trading-Lab: Six-Month Real-Money ChatGPT Micro-Cap Experiment](https://github.com/LuckyOne7777/LLM-Trading-Lab) ⭐ 7,560 | 🐛 7 | 🌐 Python | 📅 2026-06-24 - Lucky One, 2025; ships with a 40-page evaluation paper. Forward-only audit of ChatGPT managing a real US-equity micro-cap portfolio for six months under strict pre-defined rules. [paper / repo](https://github.com/LuckyOne7777/LLM-Trading-Lab) ⭐ 7,560 | 🐛 7 | 🌐 Python | 📅 2026-06-24 · [code](#agents-llm-trading-lab)
+* [FinRobot: Open-Source AI Agent Platform for Financial Analysis](https://arxiv.org/abs/2405.14767) - AI4Finance Foundation, arXiv 2405.14767 (2024). Early academic finance-AI agent platform; multimodal analyst agents tied to the FinGPT model line. [paper](https://arxiv.org/abs/2405.14767) · [code](https://github.com/AI4Finance-Foundation/FinRobot) ⭐ 8,489 | 🐛 84 | 🌐 Python | 📅 2026-10-24
+* [LLM-Trading-Lab: Six-Month Real-Money ChatGPT Micro-Cap Experiment](https://github.com/LuckyOne7777/LLM-Trading-Lab) ⭐ 7,563 | 🐛 7 | 🌐 Python | 📅 2026-06-24 - Lucky One, 2025; ships with a 40-page evaluation paper. Forward-only audit of ChatGPT managing a real US-equity micro-cap portfolio for six months under strict pre-defined rules. [paper / repo](https://github.com/LuckyOne7777/LLM-Trading-Lab) ⭐ 7,563 | 🐛 7 | 🌐 Python | 📅 2026-06-24 · [code](#agents-llm-trading-lab)
 * [TradingAgents: Multi-Agents LLM Financial Trading Framework](https://arxiv.org/abs/2412.20138) - Tauric Research team, arXiv 2412.20138 (2024). Introduces the multi-agent debate decision framework: analyst team + bull/bear researcher debate + trader + risk control + portfolio manager. [paper](https://arxiv.org/abs/2412.20138) · [code](#agents-tradingagents)
 * [Time Travel is Cheating: Going Live with DeepFund for Real-Time Fund Investment Benchmarking](https://arxiv.org/abs/2505.11065) - HKUSTDial, arXiv 2505.11065 (2025). Multi-agent fund-investment benchmark with LLM analysts and a trading arena leaderboard. [paper](https://arxiv.org/abs/2505.11065) · [code](#agents-deepfund)
 
@@ -368,11 +368,11 @@ We welcome community contributions: new entries, removal of dead links, and disc
 
 ## Related awesome lists
 
-* [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 98,524 | 🐛 5,501 | 📅 2026-11-25 - Broad MCP server directory; use this list when you only want trading, research, data, and execution tools.
-* [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) ⭐ 30,928 | 🐛 346 | 🌐 Python | 📅 2026-11-26 - Classical quant-library list; useful, but not the focus here.
-* [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) ⭐ 6,787 | 🐛 110 | 📅 2026-11-12 - Traditional AI-in-finance list for deep learning, reinforcement learning, and time-series work.
-* [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) ⭐ 5,422 | 🐛 95 | 🌐 HTML | 📅 2026-11-23 - Systematic-trading list for the broader non-agent trading tools.
-* [Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) ⭐ 264 | 🐛 3 | 📅 2026-07-24 - Curated LLM quantitative-trading paper list; complements this repo's application-layer focus with broader research coverage.
+* [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 98,568 | 🐛 5,486 | 📅 2026-11-26 - Broad MCP server directory; use this list when you only want trading, research, data, and execution tools.
+* [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) ⭐ 30,952 | 🐛 355 | 🌐 Python | 📅 2026-11-27 - Classical quant-library list; useful, but not the focus here.
+* [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) ⭐ 6,786 | 🐛 112 | 📅 2026-11-12 - Traditional AI-in-finance list for deep learning, reinforcement learning, and time-series work.
+* [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) ⭐ 5,423 | 🐛 100 | 🌐 HTML | 📅 2026-11-23 - Systematic-trading list for the broader non-agent trading tools.
+* [Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers](https://github.com/Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers) ⭐ 265 | 🐛 3 | 📅 2026-07-24 - Curated LLM quantitative-trading paper list; complements this repo's application-layer focus with broader research coverage.
 * [DataArcTech/Awesome-FinLLMs](https://github.com/DataArcTech/Awesome-FinLLMs) ⭐ 69 | 🐛 0 | 📅 2026-11-05 - Comprehensive finance-LLM paper / model / dataset list (complementary to this list — they cover base models and papers, we cover the application-layer agents · MCPs · Skills).
 
 <a id="maintained-by"></a>
@@ -399,4 +399,4 @@ The maintainer team reviews new entries and category changes.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
