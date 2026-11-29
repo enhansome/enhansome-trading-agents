@@ -1,37 +1,10 @@
 {
   "items": [
     {
-      "description": "Agents are projects where an LLM is part of the actual research or trading decision. This includes analyst teams, single-agent traders, research copilots, live trading experiments, benchmarks, and tools that write or improve strategies. The TradingAgents forks are listed at the same level as the original project so the section stays easy to scan.",
+      "description": "Agents are projects where an LLM is part of the actual research or trading decision. This includes analyst teams, single-agent traders, research copilots, live trading experiments, benchmarks, and tools that write or improve strategies.",
       "items": [
         {
           "children": [
-            {
-              "node_type": "item",
-              "title": "TauricResearch/TradingAgents",
-              "description": "Multi-agent trading framework where analysts, bull/bear researchers, a trader, risk control, and a portfolio manager debate before making a decision; built with LangGraph.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "TradingAgents: Towards Agentic Finance Research",
-                "homepage": "https://tauric.ai",
-                "id": 909213664,
-                "language": "TypeScript",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-25T07:27:54Z",
-                "open_issues": 168,
-                "owner": "TauricResearch",
-                "repo": "TradingAgents",
-                "stars": 123989,
-                "topics": [
-                  "agent",
-                  "finance",
-                  "llm",
-                  "multiagent",
-                  "trading"
-                ]
-              },
-              "first_seen": "2026-08-28T16:36:12.802Z"
-            },
             {
               "node_type": "item",
               "title": "HKUDS/Vibe-Trading",
@@ -44,11 +17,11 @@
                 "id": 1198306812,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:49:34Z",
-                "open_issues": 31,
+                "last_commit": "2026-11-29T12:43:37Z",
+                "open_issues": 47,
                 "owner": "HKUDS",
                 "repo": "Vibe-Trading",
-                "stars": 39132,
+                "stars": 39271,
                 "topics": [
                   "ai-agent",
                   "algorithmic-trading",
@@ -80,7 +53,7 @@
                 "open_issues": 137,
                 "owner": "hsliuping",
                 "repo": "TradingAgents-CN",
-                "stars": 33101,
+                "stars": 33109,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -101,14 +74,14 @@
                 "open_issues": 73,
                 "owner": "HKUDS",
                 "repo": "AI-Trader",
-                "stars": 23408,
+                "stars": 23416,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
             },
             {
               "node_type": "item",
-              "title": "brokermr810/QuantDinger",
+              "title": "OpenByteInc/QuantDinger",
               "description": "Open-source AI quant-trading platform; combines multi-agent research, backtesting, live trading, and multi-exchange routing.",
               "children": [],
               "repo_info": {
@@ -118,11 +91,11 @@
                 "id": 1124295269,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T12:31:22Z",
+                "last_commit": "2026-11-29T06:41:03Z",
                 "open_issues": 39,
                 "owner": "OpenByteInc",
                 "repo": "QuantDinger",
-                "stars": 14047,
+                "stars": 14074,
                 "topics": [
                   "agentic-ai",
                   "ai-agents",
@@ -198,7 +171,7 @@
                 "open_issues": 84,
                 "owner": "AI4Finance-Foundation",
                 "repo": "FinRobot",
-                "stars": 8492,
+                "stars": 8493,
                 "topics": [
                   "aiagent",
                   "chatgpt",
@@ -228,7 +201,7 @@
                 "open_issues": 27,
                 "owner": "The-Swarm-Corporation",
                 "repo": "AutoHedge",
-                "stars": 6749,
+                "stars": 6753,
                 "topics": [
                   "ai",
                   "blackrock",
@@ -257,11 +230,11 @@
                 "id": 1136616428,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T12:00:12Z",
+                "last_commit": "2026-11-29T06:55:28Z",
                 "open_issues": 36,
                 "owner": "ginlix-ai",
                 "repo": "LangAlpha",
-                "stars": 2350,
+                "stars": 2351,
                 "topics": [
                   "agent",
                   "investment",
@@ -287,7 +260,7 @@
                 "id": 294371636,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T11:28:47Z",
+                "last_commit": "2026-11-28T19:58:06Z",
                 "open_issues": 128,
                 "owner": "Lumiwealth",
                 "repo": "lumibot",
@@ -363,7 +336,7 @@
                 "open_issues": 5,
                 "owner": "oficcejo",
                 "repo": "aiagents-stock",
-                "stars": 2113,
+                "stars": 2115,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -384,7 +357,7 @@
                 "open_issues": 29,
                 "owner": "KylinMountain",
                 "repo": "TradingAgents-AShare",
-                "stars": 915,
+                "stars": 916,
                 "topics": [
                   "agents",
                   "ai",
@@ -431,11 +404,11 @@
                 "id": 1038434342,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T09:57:18Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-29T09:28:07Z",
+                "open_issues": 2,
                 "owner": "dragon1086",
                 "repo": "prism-insight",
-                "stars": 814,
+                "stars": 816,
                 "topics": [
                   "ai",
                   "llm",
@@ -502,48 +475,6 @@
                   "quantitative-finance",
                   "strategy-ensembling",
                   "technical-analysis"
-                ]
-              },
-              "first_seen": "2026-08-28T16:36:12.802Z"
-            },
-            {
-              "node_type": "item",
-              "title": "YichengYang-Ethan/oracle3",
-              "description": "Multi-venue (Kalshi / Polymarket / Solana) prediction-market autonomous agent; Wang-Transform pricing + Kelly criterion + cross-venue arbitrage.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Oracle3: open-source trading engine and MCP server for prediction markets. Finds fee-adjusted no-arbitrage violations across related event contracts and trades them live on Kalshi, Polymarket and Solana, or on paper, under pre-trade risk limits. 13 MCP tools, JSON CLI, agent skills, 600+ tests.",
-                "homepage": "https://yichengyang-ethan.github.io/oracle3-prediction-market-agent/",
-                "id": 1169524736,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-25T07:45:31Z",
-                "open_issues": 10,
-                "owner": "YichengYang-Ethan",
-                "repo": "oracle3-prediction-market-agent",
-                "stars": 573,
-                "topics": [
-                  "agentic-ai",
-                  "ai-agents",
-                  "algorithmic-trading",
-                  "arbitrage",
-                  "backtesting",
-                  "event-contracts",
-                  "kalshi",
-                  "kelly-criterion",
-                  "llm-agents",
-                  "market-microstructure",
-                  "mcp",
-                  "mcp-server",
-                  "paper-trading",
-                  "polymarket",
-                  "prediction-markets",
-                  "python",
-                  "quantitative-finance",
-                  "risk-management",
-                  "statistical-arbitrage",
-                  "trading-bot"
                 ]
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -677,7 +608,7 @@
                 "open_issues": 0,
                 "owner": "liangdabiao",
                 "repo": "autogen-financial-analysis",
-                "stars": 168,
+                "stars": 169,
                 "topics": [
                   "skill",
                   "skills"
@@ -701,7 +632,7 @@
                 "open_issues": 0,
                 "owner": "Ganador1",
                 "repo": "FenixAI_tradingBot",
-                "stars": 161,
+                "stars": 162,
                 "topics": [
                   "ai",
                   "autonomous-agents",
@@ -806,7 +737,7 @@
               "first_seen": "2026-08-28T16:36:12.802Z"
             }
           ],
-          "description": "[!NOTE] Also useful here: guangxiangdebizi/TradingAgents-MCPmode turns TradingAgents-style research into MCP tools. The full entry is in MCPs · Research tools / analysis.\nAlso see: chrisworsey55/atlas-gic is listed under single-agent traders, but it is relevant here because it replaces debate with continuous self-research.",
+          "description": "The TradingAgents forks below build on the original LangGraph framework. See TradingAgents for the current research terminal.\n[!NOTE] Also useful here: guangxiangdebizi/TradingAgents-MCPmode turns TradingAgents-style research into MCP tools. The full entry is in MCPs · Research tools / analysis.\nAlso see: chrisworsey55/atlas-gic is listed under single-agent traders, but it is relevant here because it replaces debate with continuous self-research.",
           "node_type": "group",
           "title": "Multi-agent trading systems"
         },
@@ -828,7 +759,7 @@
                 "open_issues": 197,
                 "owner": "virattt",
                 "repo": "ai-hedge-fund",
-                "stars": 64883,
+                "stars": 64901,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -849,7 +780,7 @@
                 "open_issues": 522,
                 "owner": "NoFxAiOS",
                 "repo": "nofx",
-                "stars": 13357,
+                "stars": 13361,
                 "topics": [
                   "agentictrading",
                   "ai",
@@ -884,11 +815,11 @@
                 "id": 1161025758,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T05:40:43Z",
-                "open_issues": 124,
+                "last_commit": "2026-11-29T05:05:27Z",
+                "open_issues": 123,
                 "owner": "TraderAlice",
                 "repo": "OpenAlice",
-                "stars": 7523,
+                "stars": 7526,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -909,7 +840,7 @@
                 "open_issues": 55,
                 "owner": "alsk1992",
                 "repo": "CloddsBot",
-                "stars": 3135,
+                "stars": 3140,
                 "topics": [
                   "agi",
                   "ai",
@@ -951,7 +882,7 @@
                 "open_issues": 3,
                 "owner": "chrisworsey55",
                 "repo": "atlas-gic",
-                "stars": 2464,
+                "stars": 2466,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1001,7 +932,7 @@
                 "open_issues": 1,
                 "owner": "danilobatson",
                 "repo": "ai-trading-agent-gemini",
-                "stars": 523,
+                "stars": 526,
                 "topics": [
                   "ai",
                   "cryptocurrency",
@@ -1054,6 +985,46 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
+              "title": "qrak/LLM_trader",
+              "description": "Single-agent paper trader feeding market indicators, news, and closed-trade memory to an LLM with public decisions.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "An LLM trading agent that shows its work: the chart, the prompt, the memory it retrieved, and every loss. Paper trading, public ledger.",
+                "homepage": "https://semanticsignal.qrak.org",
+                "id": 940742140,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-28T22:40:49Z",
+                "open_issues": 0,
+                "owner": "qrak",
+                "repo": "LLM_trader",
+                "stars": 141,
+                "topics": [
+                  "ai",
+                  "ai-agent",
+                  "algorithmic-trading",
+                  "ccxt",
+                  "cryptocurrency",
+                  "llm",
+                  "market-analysis",
+                  "mcp",
+                  "multimodal",
+                  "openrouter",
+                  "paper-trading",
+                  "python",
+                  "sentiment-analysis",
+                  "technical-analysis",
+                  "technical-indicators",
+                  "trading",
+                  "trading-bot",
+                  "tradingbot"
+                ]
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
             }
           ],
           "description": null,
@@ -1062,6 +1033,33 @@
         },
         {
           "children": [
+            {
+              "node_type": "item",
+              "title": "TauricResearch/TradingAgents",
+              "description": "Multi-agent financial research terminal with four specialist agents and 16 built-in skills. Review the research plan before it runs and export reports with cited sources.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "TradingAgents: Towards Agentic Finance Research",
+                "homepage": "https://tauric.ai",
+                "id": 909213664,
+                "language": "TypeScript",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-25T07:27:54Z",
+                "open_issues": 169,
+                "owner": "TauricResearch",
+                "repo": "TradingAgents",
+                "stars": 124092,
+                "topics": [
+                  "agent",
+                  "finance",
+                  "llm",
+                  "multiagent",
+                  "trading"
+                ]
+              },
+              "first_seen": "2026-08-28T16:36:12.802Z"
+            },
             {
               "node_type": "item",
               "title": "ZhuLinsen/daily_stock_analysis",
@@ -1074,11 +1072,11 @@
                 "id": 1131513930,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T12:38:39Z",
-                "open_issues": 45,
+                "last_commit": "2026-11-29T13:02:54Z",
+                "open_issues": 42,
                 "owner": "ZhuLinsen",
                 "repo": "daily_stock_analysis",
-                "stars": 75107,
+                "stars": 75284,
                 "topics": [
                   "a-stock",
                   "ai-agent",
@@ -1104,10 +1102,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T23:36:33Z",
-                "open_issues": 66,
+                "open_issues": 70,
                 "owner": "TNT-Likely",
                 "repo": "PanWatch",
-                "stars": 2578,
+                "stars": 2598,
                 "topics": [
                   "a-share",
                   "agent",
@@ -1135,6 +1133,32 @@
             },
             {
               "node_type": "item",
+              "title": "TauricResearch/Trading-R1",
+              "description": "Financial research terminal with a background service for scheduled reports. Send reports to Telegram, email, or a local folder.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Trading-R1 by Tauric Research",
+                "homepage": "https://arxiv.org/pdf/2509.11420",
+                "id": 1056943759,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-25T07:23:38Z",
+                "open_issues": 1,
+                "owner": "TauricResearch",
+                "repo": "Trading-R1",
+                "stars": 785,
+                "topics": [
+                  "agent",
+                  "finance",
+                  "harness",
+                  "llm"
+                ]
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
+            },
+            {
+              "node_type": "item",
               "title": "YoungCan-Wang/WyckoffTradingAgent",
               "description": "AI stock-analysis assistant for A/HK/US equities; uses Wyckoff price-volume logic and ships CLI, web, and MCP tools.",
               "children": [],
@@ -1145,11 +1169,11 @@
                 "id": 1132473569,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T11:08:24Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-29T11:08:34Z",
+                "open_issues": 30,
                 "owner": "YoungCan-Wang",
                 "repo": "WyckoffTradingAgent",
-                "stars": 781,
+                "stars": 782,
                 "topics": [
                   "a-shares",
                   "ai-trading-agent",
@@ -1197,7 +1221,7 @@
                 "open_issues": 4,
                 "owner": "HKUSTDial",
                 "repo": "DeepEar",
-                "stars": 297,
+                "stars": 299,
                 "topics": [
                   "agent",
                   "finance",
@@ -1260,7 +1284,7 @@
                 "open_issues": 7,
                 "owner": "LuckyOne7777",
                 "repo": "LLM-Trading-Lab",
-                "stars": 7563,
+                "stars": 7564,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1281,7 +1305,7 @@
                 "open_issues": 13,
                 "owner": "wquguru",
                 "repo": "nof0",
-                "stars": 2755,
+                "stars": 2756,
                 "topics": [
                   "agentic-ai",
                   "ai",
@@ -1371,10 +1395,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-09T04:20:33Z",
-                "open_issues": 32,
+                "open_issues": 31,
                 "owner": "ryanfrigo",
                 "repo": "kalshi-ai-trading-bot",
-                "stars": 665,
+                "stars": 666,
                 "topics": [
                   "agentic-ai",
                   "ai-agents",
@@ -1447,7 +1471,7 @@
               "first_seen": "2026-08-28T16:36:12.802Z"
             }
           ],
-          "description": "Also useful here: agent-next/polymarket-paper-trader is listed under MCPs because it is a paper-trading simulator, but it is built for AI agents.\nAlso see: YichengYang-Ethan/oracle3 is listed with multi-agent systems above, and it is especially relevant here for multi-venue prediction-market arbitrage.",
+          "description": "Also useful here: agent-next/polymarket-paper-trader is listed under MCPs because it is a paper-trading simulator, but it is built for AI agents.\nAlso see: YichengYang-Ethan/oracle3-prediction-market-agent is listed under MCPs because it is now primarily a prediction-market MCP server, and it is relevant here for multi-venue arbitrage and paper trading.",
           "node_type": "group",
           "title": "Prediction-market specialists"
         },
@@ -1507,6 +1531,31 @@
                 ]
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Yijia-Xiao/FinanceHarness",
+              "description": "Autonomous financial-research harness with cited, point-in-time workflows and FinanceGym evaluation.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "FinanceHarness: Autonomous Financial Deep Research Framework",
+                "homepage": "https://arxiv.org/pdf/2607.27853",
+                "id": 1322091211,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-18T01:42:49Z",
+                "open_issues": 2,
+                "owner": "Yijia-Xiao",
+                "repo": "FinanceHarness",
+                "stars": 235,
+                "topics": [
+                  "agentic-framework",
+                  "finance",
+                  "harness"
+                ]
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
             },
             {
               "node_type": "item",
@@ -1573,7 +1622,7 @@
                 "open_issues": 25,
                 "owner": "HammerGPT",
                 "repo": "Hyper-Alpha-Arena",
-                "stars": 1211,
+                "stars": 1212,
                 "topics": [
                   "ai-trading",
                   "automated-trading",
@@ -1602,7 +1651,7 @@
                 "open_issues": 2,
                 "owner": "Miasyster",
                 "repo": "QuantGPT",
-                "stars": 522,
+                "stars": 525,
                 "topics": [
                   "a-shares",
                   "ai-agent",
@@ -1616,6 +1665,41 @@
                 ]
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Blave-TW/blave-agent",
+              "description": "Desktop app where your Claude Code or Codex writes a strategy, backtests it with a permutation test, and runs it live.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Quant infrastructure for AI agents — a free, open-source desktop workspace for macOS and Windows where your Claude Code or Codex turns a trading idea into a backtested strategy and runs it live.",
+                "homepage": "https://blave.org",
+                "id": 1223137280,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-29T05:00:17Z",
+                "open_issues": 1,
+                "owner": "Blave-TW",
+                "repo": "blave-agent",
+                "stars": 383,
+                "topics": [
+                  "ai-agent",
+                  "algorithmic-trading",
+                  "backtesting",
+                  "claude-code",
+                  "codex",
+                  "crypto",
+                  "electron",
+                  "macos",
+                  "mcp",
+                  "quant",
+                  "taiwan-stock",
+                  "trading-bot",
+                  "windows"
+                ]
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
             },
             {
               "node_type": "item",
@@ -1639,7 +1723,7 @@
               "first_seen": "2026-08-28T16:36:12.802Z"
             }
           ],
-          "description": "Note: is not listed yet because its terminal has not launched. It can be added once the project is publicly usable.",
+          "description": null,
           "node_type": "group",
           "title": "Strategy coding / self-improving agents"
         }
@@ -1667,7 +1751,7 @@
                 "open_issues": 4,
                 "owner": "6551Team",
                 "repo": "opennews-mcp",
-                "stars": 2442,
+                "stars": 2445,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1705,11 +1789,11 @@
                 "id": 1115093974,
                 "language": "TypeScript",
                 "license": "ISC",
-                "last_commit": "2026-11-28T11:28:20Z",
+                "last_commit": "2026-11-28T14:28:33Z",
                 "open_issues": 0,
                 "owner": "chengzuopeng",
                 "repo": "stock-sdk",
-                "stars": 2010,
+                "stars": 2014,
                 "topics": [
                   "a-share",
                   "ai-agent",
@@ -1782,7 +1866,7 @@
                 "open_issues": 8,
                 "owner": "saidsurucu",
                 "repo": "borsa-mcp",
-                "stars": 705,
+                "stars": 707,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1840,6 +1924,34 @@
             },
             {
               "node_type": "item",
+              "title": "BlockRunAI/blockrun-mcp",
+              "description": "Real-time data MCP with pay-per-call x402 payments; covers search, research, quotes, crypto, X, and Twitter.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Live data for AI agents — search, research, markets, crypto, X/Twitter. Pay-per-call via x402 micropayments.",
+                "homepage": "https://www.npmjs.com/package/@blockrun/mcp",
+                "id": 1132602643,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-11-28T21:07:18Z",
+                "open_issues": 3,
+                "owner": "BlockRunAI",
+                "repo": "blockrun-mcp",
+                "stars": 392,
+                "topics": [
+                  "ai",
+                  "claude-code",
+                  "llm",
+                  "mcp",
+                  "mcp-server",
+                  "x402"
+                ]
+              },
+              "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
               "title": "aahl/mcp-aktools",
               "description": "Stock and crypto data MCP built on akshare / aktools; broad market-data coverage through the AKShare ecosystem.",
               "children": [],
@@ -1854,7 +1966,7 @@
                 "open_issues": 1,
                 "owner": "aahl",
                 "repo": "mcp-aktools",
-                "stars": 392,
+                "stars": 391,
                 "topics": [
                   "akshare",
                   "aktools",
@@ -1865,34 +1977,6 @@
                   "mcp-server",
                   "stock",
                   "trading"
-                ]
-              },
-              "first_seen": "2026-08-28T16:36:12.802Z"
-            },
-            {
-              "node_type": "item",
-              "title": "BlockRunAI/blockrun-mcp",
-              "description": "Real-time data MCP with pay-per-call x402 payments; covers search, research, quotes, crypto, X, and Twitter.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Live data for AI agents — search, research, markets, crypto, X/Twitter. Pay-per-call via x402 micropayments.",
-                "homepage": "https://www.npmjs.com/package/@blockrun/mcp",
-                "id": 1132602643,
-                "language": "TypeScript",
-                "license": "MIT",
-                "last_commit": "2026-11-28T05:18:19Z",
-                "open_issues": 3,
-                "owner": "BlockRunAI",
-                "repo": "blockrun-mcp",
-                "stars": 391,
-                "topics": [
-                  "ai",
-                  "claude-code",
-                  "llm",
-                  "mcp",
-                  "mcp-server",
-                  "x402"
                 ]
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1913,7 +1997,7 @@
                 "open_issues": 13,
                 "owner": "stefanoamorelli",
                 "repo": "sec-edgar-mcp",
-                "stars": 389,
+                "stars": 390,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -1969,11 +2053,11 @@
                 "id": 1191114524,
                 "language": "C#",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T12:53:27Z",
-                "open_issues": 43,
+                "last_commit": "2026-11-29T13:14:54Z",
+                "open_issues": 42,
                 "owner": "daniel3303",
                 "repo": "Equibles",
-                "stars": 248,
+                "stars": 249,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -2015,7 +2099,7 @@
                 "open_issues": 7,
                 "owner": "zwldarren",
                 "repo": "akshare-one-mcp",
-                "stars": 247,
+                "stars": 248,
                 "topics": [
                   "akshare",
                   "mcp",
@@ -2203,7 +2287,7 @@
             {
               "node_type": "item",
               "title": "alpacahq/alpaca-mcp-server",
-              "description": "Alpaca's official MCP for market data plus paper or live trading in equities, ETFs, options, and crypto. (← used by: tradermonty/claude-trading-skills, staskh/trading_skills, huygiatrng/AlpacaTradingAgent.)",
+              "description": "Alpaca's official MCP for market data plus paper or live trading in equities, ETFs, options, and crypto. (← used by: tradermonty/claude-trading-skills, staskh/trading_skills.)",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2216,7 +2300,7 @@
                 "open_issues": 33,
                 "owner": "alpacahq",
                 "repo": "alpaca-mcp-server",
-                "stars": 1122,
+                "stars": 1129,
                 "topics": [
                   "ai-trading",
                   "algorithmic-trading",
@@ -2278,7 +2362,7 @@
                 "open_issues": 7,
                 "owner": "krakenfx",
                 "repo": "kraken-cli",
-                "stars": 820,
+                "stars": 821,
                 "topics": [
                   "ai-agents",
                   "algorithmic-trading",
@@ -2320,7 +2404,7 @@
                 "open_issues": 5,
                 "owner": "okx",
                 "repo": "agent-trade-kit",
-                "stars": 522,
+                "stars": 523,
                 "topics": [
                   "ai-agent",
                   "crypto-trading",
@@ -2348,7 +2432,7 @@
                 "open_issues": 2,
                 "owner": "Qoyyuum",
                 "repo": "mcp-metatrader5-server",
-                "stars": 249,
+                "stars": 250,
                 "topics": [
                   "mcp-server",
                   "metatrader-5"
@@ -2425,7 +2509,7 @@
                 "open_issues": 0,
                 "owner": "taylorwilsdon",
                 "repo": "quantconnect-mcp",
-                "stars": 125,
+                "stars": 126,
                 "topics": [
                   "lean-engine",
                   "quantconnect",
@@ -2437,9 +2521,51 @@
                 ]
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
+              "title": "bybit-exchange/trading-mcp",
+              "description": "Bybit official MCP for the V5 API: market data, spot and derivatives orders, positions, assets, WebSocket streams.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "MCP server for Bybit's V5 API — 382 tools spanning market data, trading, positions, assets, earn and WebSocket streams.",
+                "homepage": null,
+                "id": 1210331596,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-11-23T09:41:36Z",
+                "open_issues": 4,
+                "owner": "bybit-exchange",
+                "repo": "trading-mcp",
+                "stars": 46,
+                "topics": []
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
+            },
+            {
+              "node_type": "item",
+              "title": "coinbase/agents",
+              "description": "Coinbase's official MCP and Agent Skills for crypto, derivatives, and equities with server-side spend limits.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1383717403,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-24T18:03:32Z",
+                "open_issues": 20,
+                "owner": "coinbase",
+                "repo": "agents",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
             }
           ],
-          "description": "Also useful for Skills readers: krakenfx/kraken-cli includes 50 bundled SKILL.md packages. The main entry is here because it is primarily an exchange trading tool.",
+          "description": "Also useful for Skills readers: krakenfx/kraken-cli (50 bundled SKILL.md packages) and coinbase/agents both include Agent Skills. Their main entries stay here because they are primarily exchange trading tools.",
           "node_type": "group",
           "title": "Brokerage / exchange trading"
         },
@@ -2497,7 +2623,7 @@
                 "open_issues": 11,
                 "owner": "wshobson",
                 "repo": "maverick-mcp",
-                "stars": 737,
+                "stars": 738,
                 "topics": [
                   "ai-agents",
                   "anthropic",
@@ -2522,6 +2648,48 @@
                 ]
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ZhuLinsen/alphasift",
+              "description": "7-market stock screener, Walk-Forward pattern replay, and 14-tool STDIO MCP with live rules-vs-AI T+N benchmarks.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger",
+                "homepage": "https://alphasift.zhulinsen.tech/",
+                "id": 1208414797,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-29T12:46:56Z",
+                "open_issues": 1,
+                "owner": "ZhuLinsen",
+                "repo": "alphasift",
+                "stars": 619,
+                "topics": [
+                  "a-shares",
+                  "agent-skill",
+                  "ai-agent",
+                  "akshare",
+                  "algorithmic-trading",
+                  "backtesting",
+                  "claude-code",
+                  "deepseek",
+                  "llm",
+                  "mcp",
+                  "mcp-server",
+                  "openclaw",
+                  "python",
+                  "quant",
+                  "quantitative-finance",
+                  "quantitative-trading",
+                  "stock",
+                  "stock-analysis",
+                  "stock-screener",
+                  "yfinance"
+                ]
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
             },
             {
               "node_type": "item",
@@ -2560,7 +2728,7 @@
                 "open_issues": 7,
                 "owner": "guangxiangdebizi",
                 "repo": "TradingAgents-MCPmode",
-                "stars": 343,
+                "stars": 342,
                 "topics": [
                   "agent",
                   "finance",
@@ -2605,7 +2773,7 @@
             {
               "node_type": "item",
               "title": "atilaahmettaner/tradingview-mcp",
-              "description": "30+-tool TradingView MCP; 6 backtest strategies + Reddit sentiment + news + multi-exchange; many tools work without an API key.",
+              "description": "39-tool trading MCP; screeners, multi-timeframe TA, 9 walk-forward backtest strategies, and Marketaux news/sentiment.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2614,11 +2782,11 @@
                 "id": 1034736943,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-20T19:05:01Z",
+                "last_commit": "2026-11-28T18:39:31Z",
                 "open_issues": 9,
                 "owner": "atilaahmettaner",
                 "repo": "tradingview-mcp",
-                "stars": 5347,
+                "stars": 5354,
                 "topics": [
                   "claude-desktop",
                   "cryptocurrency",
@@ -2660,7 +2828,7 @@
                 "open_issues": 13,
                 "owner": "caiovicentino",
                 "repo": "polymarket-mcp-server",
-                "stars": 755,
+                "stars": 756,
                 "topics": [
                   "ai-trading",
                   "anthropic",
@@ -2676,6 +2844,48 @@
                   "python",
                   "trading",
                   "websocket"
+                ]
+              },
+              "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
+              "title": "YichengYang-Ethan/oracle3-prediction-market-agent",
+              "description": "Prediction-market MCP server: LLM agents get Kalshi/Polymarket books, fee-aware arbitrage checks, and paper trading.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Oracle3: open-source trading engine and MCP server for prediction markets. Finds fee-adjusted no-arbitrage violations across related event contracts and trades them live on Kalshi, Polymarket and Solana, or on paper, under pre-trade risk limits. 13 MCP tools, JSON CLI, agent skills, 600+ tests.",
+                "homepage": "https://yichengyang-ethan.github.io/oracle3-prediction-market-agent/",
+                "id": 1169524736,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-25T07:45:31Z",
+                "open_issues": 10,
+                "owner": "YichengYang-Ethan",
+                "repo": "oracle3-prediction-market-agent",
+                "stars": 574,
+                "topics": [
+                  "agentic-ai",
+                  "ai-agents",
+                  "algorithmic-trading",
+                  "arbitrage",
+                  "backtesting",
+                  "event-contracts",
+                  "kalshi",
+                  "kelly-criterion",
+                  "llm-agents",
+                  "market-microstructure",
+                  "mcp",
+                  "mcp-server",
+                  "paper-trading",
+                  "polymarket",
+                  "prediction-markets",
+                  "python",
+                  "quantitative-finance",
+                  "risk-management",
+                  "statistical-arbitrage",
+                  "trading-bot"
                 ]
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -2786,10 +2996,10 @@
                 "language": "HTML",
                 "license": "MIT",
                 "last_commit": "2026-11-27T15:52:20Z",
-                "open_issues": 43,
+                "open_issues": 44,
                 "owner": "xbtlin",
                 "repo": "ai-berkshire",
-                "stars": 17277,
+                "stars": 17287,
                 "topics": [
                   "ai",
                   "ai-agent",
@@ -2827,11 +3037,11 @@
                 "id": 1079356098,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T10:59:41Z",
-                "open_issues": 46,
+                "last_commit": "2026-11-29T13:07:28Z",
+                "open_issues": 50,
                 "owner": "tradermonty",
                 "repo": "claude-trading-skills",
-                "stars": 8790,
+                "stars": 8918,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -2852,7 +3062,7 @@
                 "open_issues": 0,
                 "owner": "himself65",
                 "repo": "finance-skills",
-                "stars": 3616,
+                "stars": 3620,
                 "topics": [
                   "agent-skills",
                   "claude-code",
@@ -2890,6 +3100,42 @@
             },
             {
               "node_type": "item",
+              "title": "komako-workshop/digital-oracle",
+              "description": "Market and macro research Skill using 13 public financial data sources for probability estimates and scenario analysis.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "AI agent skill that answers macro questions — housing, gold, BTC, geopolitics — with probability estimates mined from 13 financial data sources (Polymarket, Kalshi, CFTC, SEC & more). For Claude Code / Cursor / Codex / OpenClaw. | 让 AI Agent 从金融数据中挖掘宏观趋势的数字先知",
+                "homepage": null,
+                "id": 1178543902,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-07-26T22:44:52Z",
+                "open_issues": 1,
+                "owner": "komako-workshop",
+                "repo": "digital-oracle",
+                "stars": 916,
+                "topics": [
+                  "agent-skills",
+                  "ai-agent",
+                  "claude-code",
+                  "codex",
+                  "cursor",
+                  "finance",
+                  "kalshi",
+                  "llm",
+                  "macroeconomics",
+                  "market-data",
+                  "openclaw",
+                  "polymarket",
+                  "prediction-markets",
+                  "quantitative-finance"
+                ]
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
+            },
+            {
+              "node_type": "item",
               "title": "quant-sentiment-ai/claude-equity-research",
               "description": "Claude Code research Skill for buy / sell / hold reports using fundamentals, technicals, option flow, insider activity, and sector context.",
               "children": [],
@@ -2900,11 +3146,11 @@
                 "id": 1053779296,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T13:58:19Z",
+                "last_commit": "2026-11-28T13:09:51Z",
                 "open_issues": 0,
                 "owner": "quant-sentiment-ai",
                 "repo": "claude-equity-research",
-                "stars": 767,
+                "stars": 770,
                 "topics": [
                   "ai-powered",
                   "claude-code",
@@ -2970,7 +3216,7 @@
                 "open_issues": 5,
                 "owner": "JoelLewis",
                 "repo": "finance_skills",
-                "stars": 269,
+                "stars": 270,
                 "topics": [
                   "claude",
                   "claude-code",
@@ -2992,6 +3238,32 @@
           "children": [
             {
               "node_type": "item",
+              "title": "binance/binance-skills-hub",
+              "description": "Binance's official Skills hub with 21 packages for crypto research, trading, wallets, and DeFi.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Binance Skills Hub is an open skills marketplace that gives AI agents native access to crypto",
+                "homepage": null,
+                "id": 1171431641,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-11-12T14:05:39Z",
+                "open_issues": 40,
+                "owner": "binance",
+                "repo": "binance-skills-hub",
+                "stars": 1233,
+                "topics": [
+                  "agents",
+                  "ai",
+                  "crypto",
+                  "skills"
+                ]
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
+            },
+            {
+              "node_type": "item",
               "title": "GMGNAI/gmgn-skills",
               "description": "GMGN Agent Skills for querying tokens, wallets, and market data, and executing on-chain trades across Solana, BSC, and Base.",
               "children": [],
@@ -3003,10 +3275,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-13T09:47:14Z",
-                "open_issues": 52,
+                "open_issues": 54,
                 "owner": "GMGNAI",
                 "repo": "gmgn-skills",
-                "stars": 745,
+                "stars": 749,
                 "topics": [
                   "ai-agents",
                   "api",
@@ -3056,7 +3328,7 @@
                 "open_issues": 8,
                 "owner": "okx",
                 "repo": "agent-skills",
-                "stars": 203,
+                "stars": 204,
                 "topics": [
                   "ai-agent",
                   "algorithmic-trading",
@@ -3091,6 +3363,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
+              "title": "MetaMask/agent-skills",
+              "description": "MetaMask official Agent Wallet Skills for self-custodial swaps, bridges, Hyperliquid perps, and Polymarket orders.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Skills for MM agentic cli",
+                "homepage": null,
+                "id": 1252026244,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-10-22T03:49:13Z",
+                "open_issues": 10,
+                "owner": "MetaMask",
+                "repo": "agent-skills",
+                "stars": 31,
+                "topics": []
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
             }
           ],
           "description": null,
@@ -3115,7 +3408,7 @@
                 "open_issues": 1,
                 "owner": "MobiusQuant",
                 "repo": "OpenMobius-skill",
-                "stars": 737,
+                "stars": 738,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -3188,6 +3481,48 @@
                 ]
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
+              "title": "0xArchiveIO/0xarchive-quant",
+              "description": "Deterministic Rust backtest engine and Agent Skill for Hyperliquid/Lighter with trial ledgers and sealed holdout.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed holdout and a verdict you can rerun, on 0xArchive market data.",
+                "homepage": "https://www.0xarchive.io/github-skill",
+                "id": 1163040616,
+                "language": "Rust",
+                "license": "MIT",
+                "last_commit": "2026-11-24T18:12:36Z",
+                "open_issues": 5,
+                "owner": "0xArchiveIO",
+                "repo": "0xarchive-quant",
+                "stars": 100,
+                "topics": [
+                  "agent-skills",
+                  "algorithmic-trading",
+                  "backtester",
+                  "backtesting",
+                  "claude-code",
+                  "claude-code-plugin",
+                  "claude-skill",
+                  "codex",
+                  "crypto",
+                  "defi",
+                  "funding-rates",
+                  "hyperliquid",
+                  "hyperliquid-backtest",
+                  "lighterxyz",
+                  "market-data",
+                  "orderbook",
+                  "quant",
+                  "quantitative-finance",
+                  "rust",
+                  "trading-strategies"
+                ]
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
             }
           ],
           "description": null,
@@ -3241,7 +3576,7 @@
                 "open_issues": 20,
                 "owner": "staskh",
                 "repo": "trading_skills",
-                "stars": 422,
+                "stars": 424,
                 "topics": [
                   "ai-trading",
                   "claude",
@@ -3273,6 +3608,29 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
+              "title": "trading212-labs/agent-skills",
+              "description": "Trading 212 official Agent Skill for its Public API: portfolio, history, market/limit/stop orders; demo or live.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "✨ Supercharge your AI agent with the power of the Trading 212 API",
+                "homepage": "https://www.trading212.com",
+                "id": 1148823948,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-09-08T15:29:38Z",
+                "open_issues": 2,
+                "owner": "trading212-labs",
+                "repo": "agent-skills",
+                "stars": 146,
+                "topics": [
+                  "trading212"
+                ]
+              },
+              "first_seen": "2026-11-29T13:17:39.467Z"
             }
           ],
           "description": "Also useful here: krakenfx/kraken-cli includes SKILL.md packages for crypto, xStocks, forex, and derivatives. The full entry is under MCPs because Kraken CLI is mainly an exchange trading tool.",
@@ -3289,6 +3647,33 @@
           "children": [
             {
               "node_type": "item",
+              "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+              "description": "Tauric Research team, arXiv 2412.20138 (2024). Introduces the multi-agent debate decision framework: analyst team + bull/bear researcher debate + trader + risk control + portfolio manager. paper · code (v0.7.1)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "TradingAgents: Towards Agentic Finance Research",
+                "homepage": "https://tauric.ai",
+                "id": 909213664,
+                "language": "TypeScript",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-25T07:27:54Z",
+                "open_issues": 169,
+                "owner": "TauricResearch",
+                "repo": "TradingAgents",
+                "stars": 124092,
+                "topics": [
+                  "agent",
+                  "finance",
+                  "llm",
+                  "multiagent",
+                  "trading"
+                ]
+              },
+              "first_seen": "2026-08-28T16:36:12.802Z"
+            },
+            {
+              "node_type": "item",
               "title": "FinRobot: Open-Source AI Agent Platform for Financial Analysis",
               "description": "AI4Finance Foundation, arXiv 2405.14767 (2024). Early academic finance-AI agent platform; multimodal analyst agents tied to the FinGPT model line. paper · code",
               "children": [],
@@ -3303,7 +3688,7 @@
                 "open_issues": 84,
                 "owner": "AI4Finance-Foundation",
                 "repo": "FinRobot",
-                "stars": 8492,
+                "stars": 8493,
                 "topics": [
                   "aiagent",
                   "chatgpt",
@@ -3333,7 +3718,7 @@
                 "open_issues": 7,
                 "owner": "LuckyOne7777",
                 "repo": "LLM-Trading-Lab",
-                "stars": 7563,
+                "stars": 7564,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -3361,11 +3746,11 @@
             "id": 896335270,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-26T22:26:12Z",
-            "open_issues": 5571,
+            "last_commit": "2026-11-29T05:48:47Z",
+            "open_issues": 5656,
             "owner": "punkpeye",
             "repo": "awesome-mcp-servers",
-            "stars": 98596,
+            "stars": 98636,
             "topics": [
               "ai",
               "mcp"
@@ -3385,11 +3770,11 @@
             "id": 43425480,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-28T01:02:26Z",
-            "open_issues": 363,
+            "last_commit": "2026-11-29T01:02:22Z",
+            "open_issues": 369,
             "owner": "wilsonfreitas",
             "repo": "awesome-quant",
-            "stars": 30961,
+            "stars": 30974,
             "topics": [
               "algorithmic-trading-engine",
               "algorithmic-trading-library",
@@ -3428,10 +3813,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-12T05:25:29Z",
-            "open_issues": 115,
+            "open_issues": 119,
             "owner": "georgezouq",
             "repo": "awesome-ai-in-finance",
-            "stars": 6788,
+            "stars": 6790,
             "topics": [
               "analysis",
               "awesome",
@@ -3462,10 +3847,10 @@
             "language": "HTML",
             "license": "MIT",
             "last_commit": "2026-11-23T09:24:57Z",
-            "open_issues": 101,
+            "open_issues": 102,
             "owner": "wangzhe3224",
             "repo": "awesome-systematic-trading",
-            "stars": 5423,
+            "stars": 5426,
             "topics": [
               "algorithmic-trading",
               "alpha",
@@ -3542,7 +3927,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:56:00.759Z",
+    "last_updated": "2026-11-29T13:17:39.467Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.",
@@ -3550,11 +3935,11 @@
       "id": 1218493681,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-08-13T03:30:06Z",
-      "open_issues": 50,
+      "last_commit": "2026-11-28T17:45:08Z",
+      "open_issues": 4,
       "owner": "LLMQuant",
       "repo": "awesome-trading-agents",
-      "stars": 1039,
+      "stars": 1045,
       "topics": [
         "agent-skills",
         "agentic-ai",
@@ -3571,7 +3956,7 @@
         "trading-agents"
       ]
     },
-    "original_repository_sha": "a5bcbc6a192386e7c625976082715dabed9bfb26",
+    "original_repository_sha": "42431c7d765cf364ae3a85ebcbda36aec73350e3",
     "enhanced_repository": "enhansome/enhansome-trading-agents",
     "enhanced_repository_description": null,
     "title": "Awesome trading agents with stars"
