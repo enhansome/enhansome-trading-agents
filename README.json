@@ -17,11 +17,11 @@
                 "id": 1198306812,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T12:43:37Z",
-                "open_issues": 47,
+                "last_commit": "2026-11-30T13:45:44Z",
+                "open_issues": 54,
                 "owner": "HKUDS",
                 "repo": "Vibe-Trading",
-                "stars": 39271,
+                "stars": 39361,
                 "topics": [
                   "ai-agent",
                   "algorithmic-trading",
@@ -49,11 +49,11 @@
                 "id": 1008857871,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T03:04:40Z",
-                "open_issues": 137,
+                "last_commit": "2026-11-30T12:36:45Z",
+                "open_issues": 138,
                 "owner": "hsliuping",
                 "repo": "TradingAgents-CN",
-                "stars": 33109,
+                "stars": 33127,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -74,7 +74,7 @@
                 "open_issues": 73,
                 "owner": "HKUDS",
                 "repo": "AI-Trader",
-                "stars": 23416,
+                "stars": 23436,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -91,11 +91,11 @@
                 "id": 1124295269,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T06:41:03Z",
+                "last_commit": "2026-11-30T13:44:35Z",
                 "open_issues": 39,
                 "owner": "OpenByteInc",
                 "repo": "QuantDinger",
-                "stars": 14074,
+                "stars": 14107,
                 "topics": [
                   "agentic-ai",
                   "ai-agents",
@@ -171,7 +171,7 @@
                 "open_issues": 84,
                 "owner": "AI4Finance-Foundation",
                 "repo": "FinRobot",
-                "stars": 8493,
+                "stars": 8496,
                 "topics": [
                   "aiagent",
                   "chatgpt",
@@ -201,7 +201,7 @@
                 "open_issues": 27,
                 "owner": "The-Swarm-Corporation",
                 "repo": "AutoHedge",
-                "stars": 6753,
+                "stars": 6761,
                 "topics": [
                   "ai",
                   "blackrock",
@@ -230,11 +230,11 @@
                 "id": 1136616428,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T06:55:28Z",
+                "last_commit": "2026-11-30T08:33:00Z",
                 "open_issues": 36,
                 "owner": "ginlix-ai",
                 "repo": "LangAlpha",
-                "stars": 2351,
+                "stars": 2354,
                 "topics": [
                   "agent",
                   "investment",
@@ -260,11 +260,11 @@
                 "id": 294371636,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T19:58:06Z",
-                "open_issues": 128,
+                "last_commit": "2026-11-30T15:02:07Z",
+                "open_issues": 130,
                 "owner": "Lumiwealth",
                 "repo": "lumibot",
-                "stars": 2259,
+                "stars": 2262,
                 "topics": [
                   "agentic-trading",
                   "ai-agents",
@@ -306,7 +306,7 @@
                 "open_issues": 4,
                 "owner": "olaxbt",
                 "repo": "ai-market-maker",
-                "stars": 2121,
+                "stars": 2122,
                 "topics": [
                   "agentic-trading",
                   "claw",
@@ -336,7 +336,7 @@
                 "open_issues": 5,
                 "owner": "oficcejo",
                 "repo": "aiagents-stock",
-                "stars": 2115,
+                "stars": 2119,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -357,7 +357,7 @@
                 "open_issues": 29,
                 "owner": "KylinMountain",
                 "repo": "TradingAgents-AShare",
-                "stars": 916,
+                "stars": 917,
                 "topics": [
                   "agents",
                   "ai",
@@ -404,11 +404,11 @@
                 "id": 1038434342,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T09:28:07Z",
+                "last_commit": "2026-11-30T11:05:55Z",
                 "open_issues": 2,
                 "owner": "dragon1086",
                 "repo": "prism-insight",
-                "stars": 816,
+                "stars": 817,
                 "topics": [
                   "ai",
                   "llm",
@@ -492,7 +492,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-10T11:55:17Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "EthanAlgoX",
                 "repo": "AIStock",
                 "stars": 363,
@@ -608,7 +608,7 @@
                 "open_issues": 0,
                 "owner": "liangdabiao",
                 "repo": "autogen-financial-analysis",
-                "stars": 169,
+                "stars": 168,
                 "topics": [
                   "skill",
                   "skills"
@@ -632,7 +632,7 @@
                 "open_issues": 0,
                 "owner": "Ganador1",
                 "repo": "FenixAI_tradingBot",
-                "stars": 162,
+                "stars": 163,
                 "topics": [
                   "ai",
                   "autonomous-agents",
@@ -756,10 +756,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-09T19:10:00Z",
-                "open_issues": 197,
+                "open_issues": 198,
                 "owner": "virattt",
                 "repo": "ai-hedge-fund",
-                "stars": 64901,
+                "stars": 64916,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -780,7 +780,7 @@
                 "open_issues": 522,
                 "owner": "NoFxAiOS",
                 "repo": "nofx",
-                "stars": 13361,
+                "stars": 13363,
                 "topics": [
                   "agentictrading",
                   "ai",
@@ -815,11 +815,11 @@
                 "id": 1161025758,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T05:05:27Z",
-                "open_issues": 123,
+                "last_commit": "2026-11-30T06:57:51Z",
+                "open_issues": 126,
                 "owner": "TraderAlice",
                 "repo": "OpenAlice",
-                "stars": 7526,
+                "stars": 7529,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -840,7 +840,7 @@
                 "open_issues": 55,
                 "owner": "alsk1992",
                 "repo": "CloddsBot",
-                "stars": 3140,
+                "stars": 3143,
                 "topics": [
                   "agi",
                   "ai",
@@ -882,7 +882,7 @@
                 "open_issues": 3,
                 "owner": "chrisworsey55",
                 "repo": "atlas-gic",
-                "stars": 2466,
+                "stars": 2469,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -903,7 +903,7 @@
                 "open_issues": 1,
                 "owner": "Gajesh2007",
                 "repo": "ai-trading-agent",
-                "stars": 555,
+                "stars": 554,
                 "topics": [
                   "ai",
                   "ai-trading",
@@ -932,7 +932,7 @@
                 "open_issues": 1,
                 "owner": "danilobatson",
                 "repo": "ai-trading-agent-gemini",
-                "stars": 526,
+                "stars": 525,
                 "topics": [
                   "ai",
                   "cryptocurrency",
@@ -956,8 +956,8 @@
                 "id": 967666661,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T20:09:50Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-30T03:25:53Z",
+                "open_issues": 5,
                 "owner": "kweinmeister",
                 "repo": "agentic-trading",
                 "stars": 257,
@@ -998,7 +998,7 @@
                 "id": 940742140,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:40:49Z",
+                "last_commit": "2026-11-30T12:58:00Z",
                 "open_issues": 0,
                 "owner": "qrak",
                 "repo": "LLM_trader",
@@ -1046,10 +1046,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T07:27:54Z",
-                "open_issues": 169,
+                "open_issues": 168,
                 "owner": "TauricResearch",
                 "repo": "TradingAgents",
-                "stars": 124092,
+                "stars": 124193,
                 "topics": [
                   "agent",
                   "finance",
@@ -1072,11 +1072,11 @@
                 "id": 1131513930,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T13:02:54Z",
-                "open_issues": 42,
+                "last_commit": "2026-11-30T15:12:46Z",
+                "open_issues": 36,
                 "owner": "ZhuLinsen",
                 "repo": "daily_stock_analysis",
-                "stars": 75284,
+                "stars": 75477,
                 "topics": [
                   "a-stock",
                   "ai-agent",
@@ -1102,10 +1102,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T23:36:33Z",
-                "open_issues": 70,
+                "open_issues": 73,
                 "owner": "TNT-Likely",
                 "repo": "PanWatch",
-                "stars": 2598,
+                "stars": 2603,
                 "topics": [
                   "a-share",
                   "agent",
@@ -1147,7 +1147,7 @@
                 "open_issues": 1,
                 "owner": "TauricResearch",
                 "repo": "Trading-R1",
-                "stars": 785,
+                "stars": 789,
                 "topics": [
                   "agent",
                   "finance",
@@ -1169,11 +1169,11 @@
                 "id": 1132473569,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T11:08:34Z",
-                "open_issues": 30,
+                "last_commit": "2026-11-30T13:38:05Z",
+                "open_issues": 32,
                 "owner": "YoungCan-Wang",
                 "repo": "WyckoffTradingAgent",
-                "stars": 782,
+                "stars": 783,
                 "topics": [
                   "a-shares",
                   "ai-trading-agent",
@@ -1284,7 +1284,7 @@
                 "open_issues": 7,
                 "owner": "LuckyOne7777",
                 "repo": "LLM-Trading-Lab",
-                "stars": 7564,
+                "stars": 7562,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1305,7 +1305,7 @@
                 "open_issues": 13,
                 "owner": "wquguru",
                 "repo": "nof0",
-                "stars": 2756,
+                "stars": 2755,
                 "topics": [
                   "agentic-ai",
                   "ai",
@@ -1338,7 +1338,7 @@
                 "open_issues": 0,
                 "owner": "195440",
                 "repo": "nof1.ai",
-                "stars": 692,
+                "stars": 693,
                 "topics": [
                   "ai-auto-trading",
                   "ai-trader",
@@ -1398,7 +1398,7 @@
                 "open_issues": 31,
                 "owner": "ryanfrigo",
                 "repo": "kalshi-ai-trading-bot",
-                "stars": 666,
+                "stars": 667,
                 "topics": [
                   "agentic-ai",
                   "ai-agents",
@@ -1433,7 +1433,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-10-01T23:54:37Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "OctagonAI",
                 "repo": "kalshi-trading-bot-cli",
                 "stars": 416,
@@ -1493,7 +1493,7 @@
                 "open_issues": 132,
                 "owner": "Open-Finance-Lab",
                 "repo": "AgenticTrading",
-                "stars": 922,
+                "stars": 923,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1548,7 +1548,7 @@
                 "open_issues": 2,
                 "owner": "Yijia-Xiao",
                 "repo": "FinanceHarness",
-                "stars": 235,
+                "stars": 237,
                 "topics": [
                   "agentic-framework",
                   "finance",
@@ -1678,7 +1678,7 @@
                 "id": 1223137280,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T05:00:17Z",
+                "last_commit": "2026-11-30T05:22:16Z",
                 "open_issues": 1,
                 "owner": "Blave-TW",
                 "repo": "blave-agent",
@@ -1751,7 +1751,7 @@
                 "open_issues": 4,
                 "owner": "6551Team",
                 "repo": "opennews-mcp",
-                "stars": 2445,
+                "stars": 2444,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1772,7 +1772,7 @@
                 "open_issues": 17,
                 "owner": "financial-datasets",
                 "repo": "mcp-server",
-                "stars": 2331,
+                "stars": 2332,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1793,7 +1793,7 @@
                 "open_issues": 0,
                 "owner": "chengzuopeng",
                 "repo": "stock-sdk",
-                "stars": 2014,
+                "stars": 2016,
                 "topics": [
                   "a-share",
                   "ai-agent",
@@ -1831,7 +1831,7 @@
                 "id": 980938785,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-23T13:13:52Z",
+                "last_commit": "2026-11-30T13:59:22Z",
                 "open_issues": 5,
                 "owner": "guangxiangdebizi",
                 "repo": "FinanceMCP",
@@ -1866,7 +1866,7 @@
                 "open_issues": 8,
                 "owner": "saidsurucu",
                 "repo": "borsa-mcp",
-                "stars": 707,
+                "stars": 708,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -1905,10 +1905,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-20T17:27:48Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "massive-com",
                 "repo": "mcp_massive",
-                "stars": 404,
+                "stars": 405,
                 "topics": [
                   "cryptocurrency",
                   "fintech",
@@ -2053,11 +2053,11 @@
                 "id": 1191114524,
                 "language": "C#",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T13:14:54Z",
-                "open_issues": 42,
+                "last_commit": "2026-11-30T15:10:32Z",
+                "open_issues": 47,
                 "owner": "daniel3303",
                 "repo": "Equibles",
-                "stars": 249,
+                "stars": 251,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -2121,8 +2121,8 @@
                 "id": 957440248,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-22T14:43:59Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-29T14:13:00Z",
+                "open_issues": 2,
                 "owner": "narumiruna",
                 "repo": "yfinance-mcp",
                 "stars": 213,
@@ -2254,11 +2254,11 @@
                 "id": 479235940,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-24T00:55:54Z",
+                "last_commit": "2026-11-30T06:37:35Z",
                 "open_issues": 32,
                 "owner": "koreainvestment",
                 "repo": "open-trading-api",
-                "stars": 1682,
+                "stars": 1684,
                 "topics": [
                   "ai-trading",
                   "api-samples",
@@ -2300,7 +2300,7 @@
                 "open_issues": 33,
                 "owner": "alpacahq",
                 "repo": "alpaca-mcp-server",
-                "stars": 1129,
+                "stars": 1133,
                 "topics": [
                   "ai-trading",
                   "algorithmic-trading",
@@ -2332,7 +2332,7 @@
                 "open_issues": 31,
                 "owner": "ariadng",
                 "repo": "metatrader-mcp-server",
-                "stars": 861,
+                "stars": 862,
                 "topics": [
                   "ai",
                   "finance",
@@ -2362,7 +2362,7 @@
                 "open_issues": 7,
                 "owner": "krakenfx",
                 "repo": "kraken-cli",
-                "stars": 821,
+                "stars": 822,
                 "topics": [
                   "ai-agents",
                   "algorithmic-trading",
@@ -2404,7 +2404,7 @@
                 "open_issues": 5,
                 "owner": "okx",
                 "repo": "agent-trade-kit",
-                "stars": 523,
+                "stars": 524,
                 "topics": [
                   "ai-agent",
                   "crypto-trading",
@@ -2428,7 +2428,7 @@
                 "id": 960403871,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-23T00:07:28Z",
+                "last_commit": "2026-11-30T00:07:14Z",
                 "open_issues": 2,
                 "owner": "Qoyyuum",
                 "repo": "mcp-metatrader5-server",
@@ -2509,7 +2509,7 @@
                 "open_issues": 0,
                 "owner": "taylorwilsdon",
                 "repo": "quantconnect-mcp",
-                "stars": 126,
+                "stars": 127,
                 "topics": [
                   "lean-engine",
                   "quantconnect",
@@ -2555,11 +2555,11 @@
                 "id": 1383717403,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T18:03:32Z",
+                "last_commit": "2026-11-30T02:12:32Z",
                 "open_issues": 20,
                 "owner": "coinbase",
                 "repo": "agents",
-                "stars": 3,
+                "stars": 4,
                 "topics": []
               },
               "first_seen": "2026-11-29T13:17:39.467Z"
@@ -2587,7 +2587,7 @@
                 "open_issues": 9,
                 "owner": "mnemox-ai",
                 "repo": "tradememory-protocol",
-                "stars": 1453,
+                "stars": 1454,
                 "topics": [
                   "agentic-trading",
                   "ai-agents",
@@ -2661,11 +2661,11 @@
                 "id": 1208414797,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T12:46:56Z",
+                "last_commit": "2026-11-30T14:53:59Z",
                 "open_issues": 1,
                 "owner": "ZhuLinsen",
                 "repo": "alphasift",
-                "stars": 619,
+                "stars": 637,
                 "topics": [
                   "a-shares",
                   "agent-skill",
@@ -2786,7 +2786,7 @@
                 "open_issues": 9,
                 "owner": "atilaahmettaner",
                 "repo": "tradingview-mcp",
-                "stars": 5354,
+                "stars": 5357,
                 "topics": [
                   "claude-desktop",
                   "cryptocurrency",
@@ -2828,7 +2828,7 @@
                 "open_issues": 13,
                 "owner": "caiovicentino",
                 "repo": "polymarket-mcp-server",
-                "stars": 756,
+                "stars": 762,
                 "topics": [
                   "ai-trading",
                   "anthropic",
@@ -2999,7 +2999,7 @@
                 "open_issues": 44,
                 "owner": "xbtlin",
                 "repo": "ai-berkshire",
-                "stars": 17287,
+                "stars": 17297,
                 "topics": [
                   "ai",
                   "ai-agent",
@@ -3037,11 +3037,11 @@
                 "id": 1079356098,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T13:07:28Z",
-                "open_issues": 50,
+                "last_commit": "2026-11-30T14:37:03Z",
+                "open_issues": 54,
                 "owner": "tradermonty",
                 "repo": "claude-trading-skills",
-                "stars": 8918,
+                "stars": 9185,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -3062,7 +3062,7 @@
                 "open_issues": 0,
                 "owner": "himself65",
                 "repo": "finance-skills",
-                "stars": 3620,
+                "stars": 3622,
                 "topics": [
                   "agent-skills",
                   "claude-code",
@@ -3146,7 +3146,7 @@
                 "id": 1053779296,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T13:09:51Z",
+                "last_commit": "2026-11-29T13:28:47Z",
                 "open_issues": 0,
                 "owner": "quant-sentiment-ai",
                 "repo": "claude-equity-research",
@@ -3216,7 +3216,7 @@
                 "open_issues": 5,
                 "owner": "JoelLewis",
                 "repo": "finance_skills",
-                "stars": 270,
+                "stars": 272,
                 "topics": [
                   "claude",
                   "claude-code",
@@ -3249,10 +3249,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-12T14:05:39Z",
-                "open_issues": 40,
+                "open_issues": 41,
                 "owner": "binance",
                 "repo": "binance-skills-hub",
-                "stars": 1233,
+                "stars": 1236,
                 "topics": [
                   "agents",
                   "ai",
@@ -3275,10 +3275,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-13T09:47:14Z",
-                "open_issues": 54,
+                "open_issues": 55,
                 "owner": "GMGNAI",
                 "repo": "gmgn-skills",
-                "stars": 749,
+                "stars": 751,
                 "topics": [
                   "ai-agents",
                   "api",
@@ -3307,7 +3307,7 @@
                 "open_issues": 22,
                 "owner": "okx",
                 "repo": "onchainos-skills",
-                "stars": 349,
+                "stars": 351,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -3359,7 +3359,7 @@
                 "open_issues": 9,
                 "owner": "Polymarket",
                 "repo": "agent-skills",
-                "stars": 202,
+                "stars": 203,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -3408,7 +3408,7 @@
                 "open_issues": 1,
                 "owner": "MobiusQuant",
                 "repo": "OpenMobius-skill",
-                "stars": 738,
+                "stars": 740,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -3466,7 +3466,7 @@
                 "open_issues": 3,
                 "owner": "marketcalls",
                 "repo": "vectorbt-backtesting-skills",
-                "stars": 230,
+                "stars": 231,
                 "topics": [
                   "agent-skills",
                   "backtesting",
@@ -3572,11 +3572,11 @@
                 "id": 1163396607,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-17T16:02:16Z",
+                "last_commit": "2026-11-29T19:12:16Z",
                 "open_issues": 20,
                 "owner": "staskh",
                 "repo": "trading_skills",
-                "stars": 424,
+                "stars": 426,
                 "topics": [
                   "ai-trading",
                   "claude",
@@ -3625,7 +3625,7 @@
                 "open_issues": 2,
                 "owner": "trading212-labs",
                 "repo": "agent-skills",
-                "stars": 146,
+                "stars": 147,
                 "topics": [
                   "trading212"
                 ]
@@ -3658,10 +3658,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T07:27:54Z",
-                "open_issues": 169,
+                "open_issues": 168,
                 "owner": "TauricResearch",
                 "repo": "TradingAgents",
-                "stars": 124092,
+                "stars": 124193,
                 "topics": [
                   "agent",
                   "finance",
@@ -3688,7 +3688,7 @@
                 "open_issues": 84,
                 "owner": "AI4Finance-Foundation",
                 "repo": "FinRobot",
-                "stars": 8493,
+                "stars": 8496,
                 "topics": [
                   "aiagent",
                   "chatgpt",
@@ -3718,7 +3718,7 @@
                 "open_issues": 7,
                 "owner": "LuckyOne7777",
                 "repo": "LLM-Trading-Lab",
-                "stars": 7564,
+                "stars": 7562,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:36:12.802Z"
@@ -3746,11 +3746,11 @@
             "id": 896335270,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-29T05:48:47Z",
-            "open_issues": 5656,
+            "last_commit": "2026-11-30T09:32:12Z",
+            "open_issues": 5767,
             "owner": "punkpeye",
             "repo": "awesome-mcp-servers",
-            "stars": 98636,
+            "stars": 98662,
             "topics": [
               "ai",
               "mcp"
@@ -3770,11 +3770,11 @@
             "id": 43425480,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-29T01:02:22Z",
-            "open_issues": 369,
+            "last_commit": "2026-11-30T01:02:44Z",
+            "open_issues": 370,
             "owner": "wilsonfreitas",
             "repo": "awesome-quant",
-            "stars": 30974,
+            "stars": 31006,
             "topics": [
               "algorithmic-trading-engine",
               "algorithmic-trading-library",
@@ -3813,10 +3813,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-12T05:25:29Z",
-            "open_issues": 119,
+            "open_issues": 122,
             "owner": "georgezouq",
             "repo": "awesome-ai-in-finance",
-            "stars": 6790,
+            "stars": 6791,
             "topics": [
               "analysis",
               "awesome",
@@ -3847,10 +3847,10 @@
             "language": "HTML",
             "license": "MIT",
             "last_commit": "2026-11-23T09:24:57Z",
-            "open_issues": 102,
+            "open_issues": 106,
             "owner": "wangzhe3224",
             "repo": "awesome-systematic-trading",
-            "stars": 5426,
+            "stars": 5438,
             "topics": [
               "algorithmic-trading",
               "alpha",
@@ -3927,7 +3927,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:17:39.467Z",
+    "last_updated": "2026-11-30T15:19:10.714Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.",
@@ -3936,10 +3936,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-28T17:45:08Z",
-      "open_issues": 4,
+      "open_issues": 5,
       "owner": "LLMQuant",
       "repo": "awesome-trading-agents",
-      "stars": 1045,
+      "stars": 1054,
       "topics": [
         "agent-skills",
         "agentic-ai",
